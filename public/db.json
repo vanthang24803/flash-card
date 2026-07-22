@@ -1,0 +1,6239 @@
+{
+  "lessons": [
+    {
+      "lessonName": "Unit 01",
+      "words": [
+        {
+          "id": 1,
+          "reading": "だんせい",
+          "kanji": "男性",
+          "meaningEnglish": "man",
+          "meaningVietnamese": "nam giới"
+        },
+        {
+          "id": 2,
+          "reading": "じょせい",
+          "kanji": "女性",
+          "meaningEnglish": "woman",
+          "meaningVietnamese": "nữ giới"
+        },
+        {
+          "id": 3,
+          "reading": "こうれい",
+          "kanji": "高齢",
+          "meaningEnglish": "old age, advanced age",
+          "meaningVietnamese": "tuổi cao"
+        },
+        {
+          "id": 4,
+          "reading": "としうえ",
+          "kanji": "年上",
+          "meaningEnglish": "older",
+          "meaningVietnamese": "lớn tuổi hơn"
+        },
+        {
+          "id": 5,
+          "reading": "めうえ",
+          "kanji": "目上",
+          "meaningEnglish": "superior",
+          "meaningVietnamese": "cấp trên/người trên"
+        },
+        {
+          "id": 6,
+          "reading": "せんぱい",
+          "kanji": "先輩",
+          "meaningEnglish": "senior",
+          "meaningVietnamese": "tiền bối"
+        },
+        {
+          "id": 7,
+          "reading": "こうはい",
+          "kanji": "後輩",
+          "meaningEnglish": "junior",
+          "meaningVietnamese": "hậu bối"
+        },
+        {
+          "id": 8,
+          "reading": "じょうし",
+          "kanji": "上司",
+          "meaningEnglish": "boss",
+          "meaningVietnamese": "sếp/cấp trên trực tiếp"
+        },
+        {
+          "id": 9,
+          "reading": "あいて",
+          "kanji": "相手",
+          "meaningEnglish": "other person, opponent",
+          "meaningVietnamese": "đối phương/đối thủ"
+        },
+        {
+          "id": 10,
+          "reading": "しりあい",
+          "kanji": "知り合い",
+          "meaningEnglish": "acquaintance",
+          "meaningVietnamese": "người quen"
+        },
+        {
+          "id": 11,
+          "reading": "ゆうじん",
+          "kanji": "友人",
+          "meaningEnglish": "friend",
+          "meaningVietnamese": "bạn bè"
+        },
+        {
+          "id": 12,
+          "reading": "なか",
+          "kanji": "仲",
+          "meaningEnglish": "relations",
+          "meaningVietnamese": "quan hệ/mối quan hệ"
+        },
+        {
+          "id": 13,
+          "reading": "せいねんがっぴ",
+          "kanji": "生年月日",
+          "meaningEnglish": "date of birth",
+          "meaningVietnamese": "ngày tháng năm sinh"
+        },
+        {
+          "id": 14,
+          "reading": "たんじょう",
+          "kanji": "誕生スル",
+          "meaningEnglish": "birth",
+          "meaningVietnamese": "sinh ra/sự ra đời"
+        },
+        {
+          "id": 15,
+          "reading": "とし",
+          "kanji": "年",
+          "meaningEnglish": "year, age",
+          "meaningVietnamese": "năm/tuổi"
+        },
+        {
+          "id": 16,
+          "reading": "しゅっしん",
+          "kanji": "出身",
+          "meaningEnglish": "origin, homeland",
+          "meaningVietnamese": "xuất thân/quê quán"
+        },
+        {
+          "id": 17,
+          "reading": "こきょう",
+          "kanji": "故郷",
+          "meaningEnglish": "hometown",
+          "meaningVietnamese": "quê hương"
+        },
+        {
+          "id": 18,
+          "reading": "せいちょう",
+          "kanji": "成長スル",
+          "meaningEnglish": "growth",
+          "meaningVietnamese": "trưởng thành/phát triển"
+        },
+        {
+          "id": 19,
+          "reading": "せいじん",
+          "kanji": "成人スル",
+          "meaningEnglish": "adult",
+          "meaningVietnamese": "người trưởng thành"
+        },
+        {
+          "id": 20,
+          "reading": "ごうかく",
+          "kanji": "合格スル",
+          "meaningEnglish": "passing, acceptance",
+          "meaningVietnamese": "đỗ/trúng tuyển"
+        },
+        {
+          "id": 21,
+          "reading": "しんがく",
+          "kanji": "進学スル",
+          "meaningEnglish": "going to a higher school",
+          "meaningVietnamese": "học lên cao"
+        },
+        {
+          "id": 22,
+          "reading": "たいがく",
+          "kanji": "退学スル",
+          "meaningEnglish": "expulsion, dropping out",
+          "meaningVietnamese": "thôi học/bỏ học"
+        },
+        {
+          "id": 23,
+          "reading": "しゅうしょく",
+          "kanji": "就職スル",
+          "meaningEnglish": "getting employed, finding employment",
+          "meaningVietnamese": "tìm việc/nhận việc"
+        },
+        {
+          "id": 24,
+          "reading": "たいしょく",
+          "kanji": "退職スル",
+          "meaningEnglish": "resignation, retirement",
+          "meaningVietnamese": "nghỉ việc/từ chức"
+        },
+        {
+          "id": 25,
+          "reading": "しつぎょう",
+          "kanji": "失業スル",
+          "meaningEnglish": "unemployment",
+          "meaningVietnamese": "thất nghiệp"
+        },
+        {
+          "id": 26,
+          "reading": "ざんぎょう",
+          "kanji": "残業(ヲ)スル",
+          "meaningEnglish": "overtime work",
+          "meaningVietnamese": "làm thêm giờ"
+        },
+        {
+          "id": 27,
+          "reading": "せいかつ",
+          "kanji": "生活(ヲ)スル",
+          "meaningEnglish": "life",
+          "meaningVietnamese": "cuộc sống/sinh hoạt"
+        },
+        {
+          "id": 28,
+          "reading": "つうきん",
+          "kanji": "通勤スル",
+          "meaningEnglish": "commuting (to work)",
+          "meaningVietnamese": "đi làm (bằng phương tiện)"
+        },
+        {
+          "id": 29,
+          "reading": "がくれき",
+          "kanji": "学歴",
+          "meaningEnglish": "educational background",
+          "meaningVietnamese": "học vấn/quá trình học tập"
+        },
+        {
+          "id": 30,
+          "reading": "きゅうりょう",
+          "kanji": "給料",
+          "meaningEnglish": "salary, pay",
+          "meaningVietnamese": "lương"
+        },
+        {
+          "id": 31,
+          "reading": "めんせつ",
+          "kanji": "面接(ヲ)スル",
+          "meaningEnglish": "interview",
+          "meaningVietnamese": "phỏng vấn"
+        },
+        {
+          "id": 32,
+          "reading": "きゅうけい",
+          "kanji": "休憩(ヲ)スル",
+          "meaningEnglish": "break",
+          "meaningVietnamese": "nghỉ giải lao"
+        },
+        {
+          "id": 33,
+          "reading": "かんこう",
+          "kanji": "観光(ヲ)スル",
+          "meaningEnglish": "tourism, sightseeing",
+          "meaningVietnamese": "tham quan/du lịch"
+        },
+        {
+          "id": 34,
+          "reading": "きこく",
+          "kanji": "帰国スル",
+          "meaningEnglish": "returning to one's country",
+          "meaningVietnamese": "về nước"
+        },
+        {
+          "id": 35,
+          "reading": "きせい",
+          "kanji": "帰省スル",
+          "meaningEnglish": "returning to one's hometown",
+          "meaningVietnamese": "về quê"
+        },
+        {
+          "id": 36,
+          "reading": "きたく",
+          "kanji": "帰宅スル",
+          "meaningEnglish": "going home",
+          "meaningVietnamese": "về nhà"
+        },
+        {
+          "id": 37,
+          "reading": "さんか",
+          "kanji": "参加(ヲ)スル",
+          "meaningEnglish": "participation",
+          "meaningVietnamese": "tham gia"
+        },
+        {
+          "id": 38,
+          "reading": "しゅっせき",
+          "kanji": "出席スル",
+          "meaningEnglish": "attendance",
+          "meaningVietnamese": "có mặt/chuyên cần"
+        },
+        {
+          "id": 39,
+          "reading": "けっせき",
+          "kanji": "欠席スル",
+          "meaningEnglish": "absence",
+          "meaningVietnamese": "vắng mặt"
+        },
+        {
+          "id": 40,
+          "reading": "ちこく",
+          "kanji": "遅刻(ヲ)スル",
+          "meaningEnglish": "arriving late",
+          "meaningVietnamese": "đến muộn/trễ"
+        },
+        {
+          "id": 41,
+          "reading": "けしょう",
+          "kanji": "化粧(ヲ)スル",
+          "meaningEnglish": "makeup",
+          "meaningVietnamese": "trang điểm"
+        },
+        {
+          "id": 42,
+          "reading": "けいさん",
+          "kanji": "計算(ヲ)スル",
+          "meaningEnglish": "calculation",
+          "meaningVietnamese": "tính toán"
+        },
+        {
+          "id": 43,
+          "reading": "けいかく",
+          "kanji": "計画スル",
+          "meaningEnglish": "plan",
+          "meaningVietnamese": "kế hoạch"
+        },
+        {
+          "id": 44,
+          "reading": "せいこう",
+          "kanji": "成功スル",
+          "meaningEnglish": "success",
+          "meaningVietnamese": "thành công"
+        },
+        {
+          "id": 45,
+          "reading": "しっぱい",
+          "kanji": "失敗スル",
+          "meaningEnglish": "failure",
+          "meaningVietnamese": "thất bại"
+        },
+        {
+          "id": 46,
+          "reading": "じゅんび",
+          "kanji": "準備(ヲ)スル",
+          "meaningEnglish": "preparation",
+          "meaningVietnamese": "chuẩn bị"
+        },
+        {
+          "id": 47,
+          "reading": "せいり",
+          "kanji": "整理(ヲ)スル",
+          "meaningEnglish": "organizing, arrangement, disposal",
+          "meaningVietnamese": "sắp xếp/chỉnh đốn"
+        },
+        {
+          "id": 48,
+          "reading": "ちゅうもん",
+          "kanji": "注文(ヲ)スル",
+          "meaningEnglish": "order, request",
+          "meaningVietnamese": "đặt hàng/gọi món"
+        },
+        {
+          "id": 49,
+          "reading": "ちょきん",
+          "kanji": "貯金(ヲ)スル",
+          "meaningEnglish": "savings, depositing",
+          "meaningVietnamese": "tiết kiệm tiền/gửi tiền"
+        },
+        {
+          "id": 50,
+          "reading": "てつや",
+          "kanji": "徹夜(ヲ)スル",
+          "meaningEnglish": "staying up all night",
+          "meaningVietnamese": "thức trắng đêm"
+        },
+        {
+          "id": 51,
+          "reading": "ひっこし",
+          "kanji": "引っ越し(ヲ)スル",
+          "meaningEnglish": "move",
+          "meaningVietnamese": "chuyển nhà"
+        },
+        {
+          "id": 52,
+          "reading": "しんちょう",
+          "kanji": "身長",
+          "meaningEnglish": "body height",
+          "meaningVietnamese": "chiều cao"
+        },
+        {
+          "id": 53,
+          "reading": "たいじゅう",
+          "kanji": "体重",
+          "meaningEnglish": "body weight",
+          "meaningVietnamese": "cân nặng"
+        },
+        {
+          "id": 54,
+          "reading": "けが",
+          "kanji": "けが",
+          "meaningEnglish": "injury",
+          "meaningVietnamese": "vết thương"
+        },
+        {
+          "id": 55,
+          "reading": "かい",
+          "kanji": "会",
+          "meaningEnglish": "party",
+          "meaningVietnamese": "bữa tiệc/buổi hội"
+        },
+        {
+          "id": 56,
+          "reading": "しゅみ",
+          "kanji": "趣味",
+          "meaningEnglish": "hobby, interest, taste",
+          "meaningVietnamese": "sở thích"
+        },
+        {
+          "id": 57,
+          "reading": "きょうみ",
+          "kanji": "興味",
+          "meaningEnglish": "interest",
+          "meaningVietnamese": "hứng thú/quan tâm"
+        },
+        {
+          "id": 58,
+          "reading": "おもいで",
+          "kanji": "思い出",
+          "meaningEnglish": "memory",
+          "meaningVietnamese": "kỷ niệm/hồi ức"
+        },
+        {
+          "id": 59,
+          "reading": "じょうだん",
+          "kanji": "冗談",
+          "meaningEnglish": "joke",
+          "meaningVietnamese": "nói đùa"
+        },
+        {
+          "id": 60,
+          "reading": "もくてき",
+          "kanji": "目的",
+          "meaningEnglish": "purpose",
+          "meaningVietnamese": "mục đích"
+        },
+        {
+          "id": 61,
+          "reading": "やくそく",
+          "kanji": "約束(ヲ)スル",
+          "meaningEnglish": "promise, appointment",
+          "meaningVietnamese": "lời hứa/hẹn"
+        },
+        {
+          "id": 62,
+          "reading": "おしゃべり",
+          "kanji": "おしゃべり(ヲ)スル/ナ",
+          "meaningEnglish": "chatting, talkativeness",
+          "meaningVietnamese": "nói chuyện/tán gẫu"
+        },
+        {
+          "id": 63,
+          "reading": "えんりょ",
+          "kanji": "遠慮(ヲ)スル",
+          "meaningEnglish": "reserve, refraining",
+          "meaningVietnamese": "ngại ngần/khách khí"
+        },
+        {
+          "id": 64,
+          "reading": "がまん",
+          "kanji": "我慢(ヲ)スル",
+          "meaningEnglish": "endurance, patience",
+          "meaningVietnamese": "chịu đựng/nhẫn nại"
+        },
+        {
+          "id": 65,
+          "reading": "めいわく",
+          "kanji": "迷惑スル/ナ",
+          "meaningEnglish": "nuisance",
+          "meaningVietnamese": "làm phiền/quấy rầy"
+        },
+        {
+          "id": 66,
+          "reading": "きぼう",
+          "kanji": "希望スル",
+          "meaningEnglish": "hope, wish",
+          "meaningVietnamese": "hy vọng/nguyện vọng"
+        },
+        {
+          "id": 67,
+          "reading": "ゆめ",
+          "kanji": "夢",
+          "meaningEnglish": "dream",
+          "meaningVietnamese": "giấc mơ/mơ ước"
+        },
+        {
+          "id": 68,
+          "reading": "さんせい",
+          "kanji": "賛成スル",
+          "meaningEnglish": "agreement, support",
+          "meaningVietnamese": "đồng ý/tán thành"
+        },
+        {
+          "id": 69,
+          "reading": "はんたい",
+          "kanji": "反対スル",
+          "meaningEnglish": "opposite, opposition",
+          "meaningVietnamese": "phản đối"
+        },
+        {
+          "id": 70,
+          "reading": "そうぞう",
+          "kanji": "想像(ヲ)スル",
+          "meaningEnglish": "imagination",
+          "meaningVietnamese": "tưởng tượng"
+        },
+        {
+          "id": 71,
+          "reading": "どりょく",
+          "kanji": "努力(ヲ)スル",
+          "meaningEnglish": "effort",
+          "meaningVietnamese": "nỗ lực"
+        },
+        {
+          "id": 72,
+          "reading": "たいよう",
+          "kanji": "太陽",
+          "meaningEnglish": "sun",
+          "meaningVietnamese": "mặt trời"
+        },
+        {
+          "id": 73,
+          "reading": "ちきゅう",
+          "kanji": "地球",
+          "meaningEnglish": "earth",
+          "meaningVietnamese": "trái đất"
+        },
+        {
+          "id": 74,
+          "reading": "おんど",
+          "kanji": "温度",
+          "meaningEnglish": "temperature",
+          "meaningVietnamese": "nhiệt độ"
+        },
+        {
+          "id": 75,
+          "reading": "しつど",
+          "kanji": "湿度",
+          "meaningEnglish": "humidity",
+          "meaningVietnamese": "độ ẩm"
+        },
+        {
+          "id": 76,
+          "reading": "しっけ",
+          "kanji": "湿気",
+          "meaningEnglish": "being humid, moisture",
+          "meaningVietnamese": "sự ẩm ướt"
+        },
+        {
+          "id": 77,
+          "reading": "つゆ",
+          "kanji": "梅雨",
+          "meaningEnglish": "rainy season",
+          "meaningVietnamese": "mùa mưa"
+        },
+        {
+          "id": 78,
+          "reading": "かび",
+          "kanji": "かび",
+          "meaningEnglish": "mold",
+          "meaningVietnamese": "nấm mốc"
+        },
+        {
+          "id": 79,
+          "reading": "だんぼう",
+          "kanji": "暖房",
+          "meaningEnglish": "heater",
+          "meaningVietnamese": "hệ thống sưởi"
+        },
+        {
+          "id": 80,
+          "reading": "かわ",
+          "kanji": "皮",
+          "meaningEnglish": "skin, hide",
+          "meaningVietnamese": "vỏ/da"
+        },
+        {
+          "id": 81,
+          "reading": "かん",
+          "kanji": "缶",
+          "meaningEnglish": "can",
+          "meaningVietnamese": "cái lon"
+        },
+        {
+          "id": 82,
+          "reading": "がめん",
+          "kanji": "画面",
+          "meaningEnglish": "screen",
+          "meaningVietnamese": "màn hình"
+        },
+        {
+          "id": 83,
+          "reading": "ばんぐみ",
+          "kanji": "番組",
+          "meaningEnglish": "(radio/TV) program",
+          "meaningVietnamese": "chương trình"
+        },
+        {
+          "id": 84,
+          "reading": "きじ",
+          "kanji": "記事",
+          "meaningEnglish": "article (newspaper/magazine)",
+          "meaningVietnamese": "bài báo"
+        },
+        {
+          "id": 85,
+          "reading": "きんじょ",
+          "kanji": "近所",
+          "meaningEnglish": "neighborhood",
+          "meaningVietnamese": "vùng lân cận/hàng xóm"
+        },
+        {
+          "id": 86,
+          "reading": "けいさつ",
+          "kanji": "警察",
+          "meaningEnglish": "police",
+          "meaningVietnamese": "cảnh sát"
+        },
+        {
+          "id": 87,
+          "reading": "はんにん",
+          "kanji": "犯人",
+          "meaningEnglish": "criminal",
+          "meaningVietnamese": "thủ phạm/kẻ phạm tội"
+        },
+        {
+          "id": 88,
+          "reading": "こぜに",
+          "kanji": "小銭",
+          "meaningEnglish": "small change",
+          "meaningVietnamese": "tiền lẻ"
+        },
+        {
+          "id": 89,
+          "reading": "ごちそう",
+          "kanji": "ごちそうスル",
+          "meaningEnglish": "feast; treating to (a meal)",
+          "meaningVietnamese": "chiêu đãi/yến tiệc"
+        },
+        {
+          "id": 90,
+          "reading": "さくしゃ",
+          "kanji": "作者",
+          "meaningEnglish": "writer, artist",
+          "meaningVietnamese": "tác giả"
+        },
+        {
+          "id": 91,
+          "reading": "さくひん",
+          "kanji": "作品",
+          "meaningEnglish": "work (of art/literature)",
+          "meaningVietnamese": "tác phẩm"
+        },
+        {
+          "id": 92,
+          "reading": "せいふく",
+          "kanji": "制服",
+          "meaningEnglish": "uniform",
+          "meaningVietnamese": "đồng phục"
+        },
+        {
+          "id": 93,
+          "reading": "せんざい",
+          "kanji": "洗剤",
+          "meaningEnglish": "detergent",
+          "meaningVietnamese": "bột giặt/chất tẩy rửa"
+        },
+        {
+          "id": 94,
+          "reading": "そこ",
+          "kanji": "底",
+          "meaningEnglish": "bottom",
+          "meaningVietnamese": "đáy"
+        },
+        {
+          "id": 95,
+          "reading": "ちか",
+          "kanji": "地下",
+          "meaningEnglish": "underground, basement",
+          "meaningVietnamese": "dưới lòng đất/hầm"
+        },
+        {
+          "id": 96,
+          "reading": "てら",
+          "kanji": "寺",
+          "meaningEnglish": "temple",
+          "meaningVietnamese": "chùa"
+        },
+        {
+          "id": 97,
+          "reading": "どうろ",
+          "kanji": "道路",
+          "meaningEnglish": "road",
+          "meaningVietnamese": "đường sá"
+        },
+        {
+          "id": 98,
+          "reading": "さか",
+          "kanji": "坂",
+          "meaningEnglish": "hill, slope",
+          "meaningVietnamese": "dốc"
+        },
+        {
+          "id": 99,
+          "reading": "けむり",
+          "kanji": "煙",
+          "meaningEnglish": "smoke",
+          "meaningVietnamese": "khói"
+        },
+        {
+          "id": 100,
+          "reading": "はい",
+          "kanji": "灰",
+          "meaningEnglish": "ash",
+          "meaningVietnamese": "tro"
+        },
+        {
+          "id": 101,
+          "reading": "はん",
+          "kanji": "判",
+          "meaningEnglish": "seal",
+          "meaningVietnamese": "con dấu"
+        },
+        {
+          "id": 102,
+          "reading": "めいし",
+          "kanji": "名刺",
+          "meaningEnglish": "calling card, visiting card",
+          "meaningVietnamese": "danh thiếp"
+        },
+        {
+          "id": 103,
+          "reading": "めんきょ",
+          "kanji": "免許",
+          "meaningEnglish": "license",
+          "meaningVietnamese": "bằng lái/giấy phép"
+        },
+        {
+          "id": 104,
+          "reading": "おおく",
+          "kanji": "多く",
+          "meaningEnglish": "many",
+          "meaningVietnamese": "nhiều"
+        },
+        {
+          "id": 105,
+          "reading": "ぜんはん",
+          "kanji": "前半",
+          "meaningEnglish": "first half",
+          "meaningVietnamese": "nửa đầu"
+        },
+        {
+          "id": 106,
+          "reading": "こうはん",
+          "kanji": "後半",
+          "meaningEnglish": "second half",
+          "meaningVietnamese": "nửa sau"
+        },
+        {
+          "id": 107,
+          "reading": "さいこう",
+          "kanji": "最高",
+          "meaningEnglish": "highest, best, really",
+          "meaningVietnamese": "cao nhất/tuyệt vời"
+        },
+        {
+          "id": 108,
+          "reading": "さいてい",
+          "kanji": "最低",
+          "meaningEnglish": "lowest, worst, disgusting",
+          "meaningVietnamese": "thấp nhất/tồi tệ"
+        },
+        {
+          "id": 109,
+          "reading": "さいしょ",
+          "kanji": "最初",
+          "meaningEnglish": "first",
+          "meaningVietnamese": "đầu tiên"
+        },
+        {
+          "id": 110,
+          "reading": "さいご",
+          "kanji": "最後",
+          "meaningEnglish": "last, end (of the line)",
+          "meaningVietnamese": "cuối cùng"
+        },
+        {
+          "id": 111,
+          "reading": "じどう",
+          "kanji": "自動",
+          "meaningEnglish": "automation",
+          "meaningVietnamese": "tự động"
+        },
+        {
+          "id": 112,
+          "reading": "しゅるい",
+          "kanji": "種類",
+          "meaningEnglish": "type, kind",
+          "meaningVietnamese": "loại/chủng loại"
+        },
+        {
+          "id": 113,
+          "reading": "せいかく",
+          "kanji": "性格",
+          "meaningEnglish": "personality, character",
+          "meaningVietnamese": "tính cách"
+        },
+        {
+          "id": 114,
+          "reading": "せいしつ",
+          "kanji": "性質",
+          "meaningEnglish": "property, disposition",
+          "meaningVietnamese": "tính chất"
+        },
+        {
+          "id": 115,
+          "reading": "じゅんばん",
+          "kanji": "順番",
+          "meaningEnglish": "order, sequence",
+          "meaningVietnamese": "thứ tự"
+        },
+        {
+          "id": 116,
+          "reading": "ばん",
+          "kanji": "番",
+          "meaningEnglish": "one's turn, watching over",
+          "meaningVietnamese": "lượt/số thứ tự/trông coi/canh gác"
+        },
+        {
+          "id": 117,
+          "reading": "ほうほう",
+          "kanji": "方法",
+          "meaningEnglish": "method, way",
+          "meaningVietnamese": "phương pháp/cách thức"
+        },
+        {
+          "id": 118,
+          "reading": "せいひん",
+          "kanji": "製品",
+          "meaningEnglish": "product",
+          "meaningVietnamese": "sản phẩm"
+        },
+        {
+          "id": 119,
+          "reading": "ねあがり",
+          "kanji": "値上がりスル",
+          "meaningEnglish": "price rise",
+          "meaningVietnamese": "tăng giá"
+        },
+        {
+          "id": 120,
+          "reading": "なま",
+          "kanji": "生",
+          "meaningEnglish": "raw, draft (beer)",
+          "meaningVietnamese": "tươi sống/sống"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 02",
+      "words": [
+        {
+          "id": 121,
+          "reading": "かわく",
+          "kanji": "渇く",
+          "meaningEnglish": "become thirsty/parched",
+          "meaningVietnamese": "khát"
+        },
+        {
+          "id": 122,
+          "reading": "かぐ",
+          "kanji": "嗅ぐ",
+          "meaningEnglish": "smell",
+          "meaningVietnamese": "ngửi"
+        },
+        {
+          "id": 123,
+          "reading": "たたく",
+          "kanji": "叩く",
+          "meaningEnglish": "spank, tap, knock, clap",
+          "meaningVietnamese": "vỗ/đánh/gõ"
+        },
+        {
+          "id": 124,
+          "reading": "なぐる",
+          "kanji": "殴る",
+          "meaningEnglish": "punch",
+          "meaningVietnamese": "đấm/đánh"
+        },
+        {
+          "id": 125,
+          "reading": "ける",
+          "kanji": "ける",
+          "meaningEnglish": "kick",
+          "meaningVietnamese": "đá"
+        },
+        {
+          "id": 126,
+          "reading": "だく",
+          "kanji": "抱く",
+          "meaningEnglish": "hold, hug",
+          "meaningVietnamese": "ôm"
+        },
+        {
+          "id": 127,
+          "reading": "たおれる",
+          "kanji": "倒れる",
+          "meaningEnglish": "fall over, collapse",
+          "meaningVietnamese": "ngã (tự động từ)"
+        },
+        {
+          "id": 128,
+          "reading": "たおす",
+          "kanji": "倒す",
+          "meaningEnglish": "knock over, defeat",
+          "meaningVietnamese": "đánh đổ/làm ngã (tha động từ)"
+        },
+        {
+          "id": 129,
+          "reading": "おきる/おこる",
+          "kanji": "起きる/起こる",
+          "meaningEnglish": "wake up, stay up; occur, arise",
+          "meaningVietnamese": "thức dậy/xảy ra (tự động từ)"
+        },
+        {
+          "id": 130,
+          "reading": "おこす",
+          "kanji": "起こす",
+          "meaningEnglish": "wake (someone) up; stand (something) up; cause",
+          "meaningVietnamese": "đánh thức/gây ra (tha động từ)"
+        },
+        {
+          "id": 131,
+          "reading": "たずねる",
+          "kanji": "尋ねる",
+          "meaningEnglish": "ask",
+          "meaningVietnamese": "hỏi"
+        },
+        {
+          "id": 132,
+          "reading": "よぶ",
+          "kanji": "呼ぶ",
+          "meaningEnglish": "call; summon; attract",
+          "meaningVietnamese": "gọi/thu hút"
+        },
+        {
+          "id": 133,
+          "reading": "さけぶ",
+          "kanji": "叫ぶ",
+          "meaningEnglish": "yell",
+          "meaningVietnamese": "hét/kêu gào"
+        },
+        {
+          "id": 134,
+          "reading": "だまる",
+          "kanji": "黙る",
+          "meaningEnglish": "be silent; do without permission",
+          "meaningVietnamese": "im lặng"
+        },
+        {
+          "id": 135,
+          "reading": "かう",
+          "kanji": "飼う",
+          "meaningEnglish": "keep (a pet)",
+          "meaningVietnamese": "nuôi (động vật)"
+        },
+        {
+          "id": 136,
+          "reading": "かぞえる",
+          "kanji": "数える",
+          "meaningEnglish": "count; number among",
+          "meaningVietnamese": "đếm"
+        },
+        {
+          "id": 137,
+          "reading": "かわく",
+          "kanji": "乾く",
+          "meaningEnglish": "dry",
+          "meaningVietnamese": "khô (tự động từ)"
+        },
+        {
+          "id": 138,
+          "reading": "かわかす",
+          "kanji": "乾かす",
+          "meaningEnglish": "dry",
+          "meaningVietnamese": "làm khô (tha động từ)"
+        },
+        {
+          "id": 139,
+          "reading": "たたむ",
+          "kanji": "畳む",
+          "meaningEnglish": "fold",
+          "meaningVietnamese": "gấp/gập"
+        },
+        {
+          "id": 140,
+          "reading": "さそう",
+          "kanji": "誘う",
+          "meaningEnglish": "invite",
+          "meaningVietnamese": "mời/rủ rê"
+        },
+        {
+          "id": 141,
+          "reading": "おごる",
+          "kanji": "おごる",
+          "meaningEnglish": "treat to (something)",
+          "meaningVietnamese": "chiêu đãi/bao (ăn uống)"
+        },
+        {
+          "id": 142,
+          "reading": "あずかる",
+          "kanji": "預かる",
+          "meaningEnglish": "look after",
+          "meaningVietnamese": "trông nom/chăm sóc (hộ người khác)"
+        },
+        {
+          "id": 143,
+          "reading": "あずける",
+          "kanji": "預ける",
+          "meaningEnglish": "deposit, put in the care of",
+          "meaningVietnamese": "gửi/ủy thác/gửi tiền"
+        },
+        {
+          "id": 144,
+          "reading": "きまる",
+          "kanji": "決まる",
+          "meaningEnglish": "be decided; be set; be done perfectly",
+          "meaningVietnamese": "được quyết định (tự động từ)"
+        },
+        {
+          "id": 145,
+          "reading": "きめる",
+          "kanji": "決める",
+          "meaningEnglish": "decide; always do; do perfectly",
+          "meaningVietnamese": "quyết định (tha động từ)"
+        },
+        {
+          "id": 146,
+          "reading": "うつる",
+          "kanji": "写る",
+          "meaningEnglish": "(camera) takes (photos); (photo) comes out",
+          "meaningVietnamese": "được chụp/được chiếu (tự động từ)"
+        },
+        {
+          "id": 147,
+          "reading": "うつす",
+          "kanji": "写す",
+          "meaningEnglish": "take (photos), capture (on film), copy",
+          "meaningVietnamese": "chụp/chép lại (tha động từ)"
+        },
+        {
+          "id": 148,
+          "reading": "おもいだす",
+          "kanji": "思い出す",
+          "meaningEnglish": "remember, recall",
+          "meaningVietnamese": "nhớ lại"
+        },
+        {
+          "id": 149,
+          "reading": "おそわる",
+          "kanji": "教わる",
+          "meaningEnglish": "learn",
+          "meaningVietnamese": "được dạy/học được"
+        },
+        {
+          "id": 150,
+          "reading": "もうしこむ",
+          "kanji": "申し込む",
+          "meaningEnglish": "apply",
+          "meaningVietnamese": "đăng ký/ngỏ lời"
+        },
+        {
+          "id": 151,
+          "reading": "ことわる",
+          "kanji": "断る",
+          "meaningEnglish": "decline; seek permission",
+          "meaningVietnamese": "từ chối"
+        },
+        {
+          "id": 152,
+          "reading": "みつかる",
+          "kanji": "見つかる",
+          "meaningEnglish": "be found; be caught (doing something)",
+          "meaningVietnamese": "tìm thấy/bị bắt gặp (tự động từ)"
+        },
+        {
+          "id": 153,
+          "reading": "みつける",
+          "kanji": "見つける",
+          "meaningEnglish": "find",
+          "meaningVietnamese": "tìm thấy (tha động từ)"
+        },
+        {
+          "id": 154,
+          "reading": "つかまる",
+          "kanji": "捕まる",
+          "meaningEnglish": "be arrested, caught; hold on to",
+          "meaningVietnamese": "bị bắt/nắm vào (tự động từ)"
+        },
+        {
+          "id": 155,
+          "reading": "つかまえる",
+          "kanji": "捕まえる",
+          "meaningEnglish": "arrest, catch",
+          "meaningVietnamese": "bắt/tóm (tha động từ)"
+        },
+        {
+          "id": 156,
+          "reading": "のる",
+          "kanji": "乗る",
+          "meaningEnglish": "ride",
+          "meaningVietnamese": "lên (xe)"
+        },
+        {
+          "id": 157,
+          "reading": "のせる",
+          "kanji": "乗せる",
+          "meaningEnglish": "give a ride, take on",
+          "meaningVietnamese": "chở/cho lên (xe)"
+        },
+        {
+          "id": 158,
+          "reading": "おりる",
+          "kanji": "降りる/下りる",
+          "meaningEnglish": "get off; go down; receive (approval)",
+          "meaningVietnamese": "xuống (xe)/nhận (phép)/xuống (cầu thang) (tự động từ)"
+        },
+        {
+          "id": 159,
+          "reading": "おろす",
+          "kanji": "降ろす/下ろす",
+          "meaningEnglish": "drop off; take down; withdraw money",
+          "meaningVietnamese": "cho xuống/hạ xuống/rút tiền (tha động từ)"
+        },
+        {
+          "id": 160,
+          "reading": "なおる",
+          "kanji": "直る",
+          "meaningEnglish": "be fixed; improve",
+          "meaningVietnamese": "được sửa/khỏi (tự động từ)"
+        },
+        {
+          "id": 161,
+          "reading": "なおす",
+          "kanji": "直す",
+          "meaningEnglish": "fix; correct; translate",
+          "meaningVietnamese": "sửa chữa/dịch (tha động từ)"
+        },
+        {
+          "id": 162,
+          "reading": "なおる",
+          "kanji": "治る",
+          "meaningEnglish": "get better",
+          "meaningVietnamese": "khỏi (bệnh) (tự động từ)"
+        },
+        {
+          "id": 163,
+          "reading": "なおす",
+          "kanji": "治す",
+          "meaningEnglish": "cure, recover",
+          "meaningVietnamese": "chữa bệnh (tha động từ)"
+        },
+        {
+          "id": 164,
+          "reading": "なくなる",
+          "kanji": "亡くなる",
+          "meaningEnglish": "die",
+          "meaningVietnamese": "mất/qua đời (tự động từ)"
+        },
+        {
+          "id": 165,
+          "reading": "なくす",
+          "kanji": "亡くす",
+          "meaningEnglish": "lose (someone)",
+          "meaningVietnamese": "mất (người thân) (tha động từ)"
+        },
+        {
+          "id": 166,
+          "reading": "うまれる",
+          "kanji": "生まれる",
+          "meaningEnglish": "be born",
+          "meaningVietnamese": "được sinh ra (tự động từ)"
+        },
+        {
+          "id": 167,
+          "reading": "うむ",
+          "kanji": "産む/生む",
+          "meaningEnglish": "give birth, create",
+          "meaningVietnamese": "sinh/đẻ/tạo ra (tha động từ)"
+        },
+        {
+          "id": 168,
+          "reading": "であう",
+          "kanji": "出会う",
+          "meaningEnglish": "meet (by chance)",
+          "meaningVietnamese": "gặp (tình cờ)"
+        },
+        {
+          "id": 169,
+          "reading": "たずねる",
+          "kanji": "訪ねる",
+          "meaningEnglish": "visit",
+          "meaningVietnamese": "ghé thăm"
+        },
+        {
+          "id": 170,
+          "reading": "つきあう",
+          "kanji": "付き合う",
+          "meaningEnglish": "associate with, date",
+          "meaningVietnamese": "hẹn hò/đi cùng"
+        },
+        {
+          "id": 171,
+          "reading": "きく",
+          "kanji": "効く",
+          "meaningEnglish": "be effective",
+          "meaningVietnamese": "có hiệu quả"
+        },
+        {
+          "id": 172,
+          "reading": "はやる",
+          "kanji": "はやる",
+          "meaningEnglish": "be popular; spread",
+          "meaningVietnamese": "phổ biến/thịnh hành/lan rộng"
+        },
+        {
+          "id": 173,
+          "reading": "たつ",
+          "kanji": "経つ",
+          "meaningEnglish": "elapse, pass",
+          "meaningVietnamese": "trôi qua (thời gian)"
+        },
+        {
+          "id": 174,
+          "reading": "まにあう",
+          "kanji": "間に合う",
+          "meaningEnglish": "make it on time",
+          "meaningVietnamese": "kịp giờ (tự động từ)"
+        },
+        {
+          "id": 175,
+          "reading": "まにあわせる",
+          "kanji": "間に合わせる",
+          "meaningEnglish": "finish on time",
+          "meaningVietnamese": "làm cho kịp giờ (tha động từ)"
+        },
+        {
+          "id": 176,
+          "reading": "かよう",
+          "kanji": "通う",
+          "meaningEnglish": "commute, understand",
+          "meaningVietnamese": "đi học/đi làm thường xuyên/thông (hiểu lòng nhau)"
+        },
+        {
+          "id": 177,
+          "reading": "こむ",
+          "kanji": "込む",
+          "meaningEnglish": "be crowded",
+          "meaningVietnamese": "đông đúc"
+        },
+        {
+          "id": 178,
+          "reading": "すれちがう",
+          "kanji": "すれ違う",
+          "meaningEnglish": "pass each other",
+          "meaningVietnamese": "đi lướt qua nhau"
+        },
+        {
+          "id": 179,
+          "reading": "かかる",
+          "kanji": "掛かる",
+          "meaningEnglish": "be covered; take (time/money)",
+          "meaningVietnamese": "tốn/treo/gây ra (tự động từ)"
+        },
+        {
+          "id": 180,
+          "reading": "かける",
+          "kanji": "掛ける",
+          "meaningEnglish": "cover; spend; multiply",
+          "meaningVietnamese": "treo/tưới/nhân (số) (tha động từ)"
+        },
+        {
+          "id": 181,
+          "reading": "うごく",
+          "kanji": "動く",
+          "meaningEnglish": "move, work",
+          "meaningVietnamese": "chuyển động/hoạt động (tự động từ)"
+        },
+        {
+          "id": 182,
+          "reading": "うごかす",
+          "kanji": "動かす",
+          "meaningEnglish": "move; set in motion",
+          "meaningVietnamese": "làm chuyển động/vận hành (tha động từ)"
+        },
+        {
+          "id": 183,
+          "reading": "はなれる",
+          "kanji": "離れる",
+          "meaningEnglish": "be apart",
+          "meaningVietnamese": "cách xa/rời xa (tự động từ)"
+        },
+        {
+          "id": 184,
+          "reading": "はなす",
+          "kanji": "離す",
+          "meaningEnglish": "move apart; let go",
+          "meaningVietnamese": "tách ra/buông tay (tha động từ)"
+        },
+        {
+          "id": 185,
+          "reading": "ぶつかる",
+          "kanji": "ぶつかる",
+          "meaningEnglish": "collide; conflict",
+          "meaningVietnamese": "va chạm/xung đột (tự động từ)"
+        },
+        {
+          "id": 186,
+          "reading": "ぶつける",
+          "kanji": "ぶつける",
+          "meaningEnglish": "crash into",
+          "meaningVietnamese": "đâm vào/húc vào (tha động từ)"
+        },
+        {
+          "id": 187,
+          "reading": "こぼれる",
+          "kanji": "こぼれる",
+          "meaningEnglish": "be spilled",
+          "meaningVietnamese": "bị tràn/bị đổ/trào ra (tự động từ)"
+        },
+        {
+          "id": 188,
+          "reading": "こぼす",
+          "kanji": "こぼす",
+          "meaningEnglish": "spill",
+          "meaningVietnamese": "làm đổ/làm tràn (tha động từ)"
+        },
+        {
+          "id": 189,
+          "reading": "ふく",
+          "kanji": "ふく",
+          "meaningEnglish": "wipe",
+          "meaningVietnamese": "lau/chùi"
+        },
+        {
+          "id": 190,
+          "reading": "かたづく",
+          "kanji": "片付く",
+          "meaningEnglish": "be tidied, settled",
+          "meaningVietnamese": "được dọn dẹp/được giải quyết (tự động từ)"
+        },
+        {
+          "id": 191,
+          "reading": "かたづける",
+          "kanji": "片付ける",
+          "meaningEnglish": "tidy, settle",
+          "meaningVietnamese": "dọn dẹp/giải quyết (tha động từ)"
+        },
+        {
+          "id": 192,
+          "reading": "つつむ",
+          "kanji": "包む",
+          "meaningEnglish": "wrap",
+          "meaningVietnamese": "gói/bao bọc"
+        },
+        {
+          "id": 193,
+          "reading": "はる",
+          "kanji": "張る",
+          "meaningEnglish": "affix, put up",
+          "meaningVietnamese": "dán"
+        },
+        {
+          "id": 194,
+          "reading": "なくなる",
+          "kanji": "無くなる",
+          "meaningEnglish": "be lost",
+          "meaningVietnamese": "bị mất/hết (tự động từ)"
+        },
+        {
+          "id": 195,
+          "reading": "なくす",
+          "kanji": "無くす",
+          "meaningEnglish": "lose",
+          "meaningVietnamese": "làm mất/đánh mất (tha động từ)"
+        },
+        {
+          "id": 196,
+          "reading": "たりる",
+          "kanji": "足りる",
+          "meaningEnglish": "be sufficient",
+          "meaningVietnamese": "đủ"
+        },
+        {
+          "id": 197,
+          "reading": "のこる",
+          "kanji": "残る",
+          "meaningEnglish": "remain",
+          "meaningVietnamese": "còn lại/sót lại (tự động từ)"
+        },
+        {
+          "id": 198,
+          "reading": "のこす",
+          "kanji": "残す",
+          "meaningEnglish": "leave behind",
+          "meaningVietnamese": "để lại/chừa lại (tha động từ)"
+        },
+        {
+          "id": 199,
+          "reading": "くさる",
+          "kanji": "腐る",
+          "meaningEnglish": "rot",
+          "meaningVietnamese": "thối/ươn/hỏng (thức ăn)"
+        },
+        {
+          "id": 200,
+          "reading": "むける",
+          "kanji": "むける",
+          "meaningEnglish": "peel off",
+          "meaningVietnamese": "bị lột/bị bong da (tự động từ)"
+        },
+        {
+          "id": 201,
+          "reading": "むく",
+          "kanji": "むく",
+          "meaningEnglish": "peel",
+          "meaningVietnamese": "lột/gọt vỏ (tha động từ)"
+        },
+        {
+          "id": 202,
+          "reading": "すべる",
+          "kanji": "滑る",
+          "meaningEnglish": "slip, skate",
+          "meaningVietnamese": "trượt"
+        },
+        {
+          "id": 203,
+          "reading": "つもる",
+          "kanji": "積もる",
+          "meaningEnglish": "accumulate",
+          "meaningVietnamese": "chất đống/tích tụ (tự động từ)"
+        },
+        {
+          "id": 204,
+          "reading": "つむ",
+          "kanji": "積む",
+          "meaningEnglish": "pile, load, accumulate",
+          "meaningVietnamese": "chất lên/tích lũy (tha động từ)"
+        },
+        {
+          "id": 205,
+          "reading": "あく",
+          "kanji": "空く",
+          "meaningEnglish": "open, be vacant",
+          "meaningVietnamese": "trống/hở/rảnh rỗi (tự động từ)"
+        },
+        {
+          "id": 206,
+          "reading": "あける",
+          "kanji": "空ける",
+          "meaningEnglish": "vacate, keep open",
+          "meaningVietnamese": "đục lỗ/bỏ trống/để dành (tha động từ)"
+        },
+        {
+          "id": 207,
+          "reading": "さがる",
+          "kanji": "下がる",
+          "meaningEnglish": "go down, step back",
+          "meaningVietnamese": "hạ xuống/giảm/lùi lại (tự động từ)"
+        },
+        {
+          "id": 208,
+          "reading": "さげる",
+          "kanji": "下げる",
+          "meaningEnglish": "lower, take away",
+          "meaningVietnamese": "hạ xuống/lấy đi/giảm (tha động từ)"
+        },
+        {
+          "id": 209,
+          "reading": "ひえる",
+          "kanji": "冷える",
+          "meaningEnglish": "be chilled",
+          "meaningVietnamese": "bị lạnh/nguội đi (tự động từ)"
+        },
+        {
+          "id": 210,
+          "reading": "ひやす",
+          "kanji": "冷やす",
+          "meaningEnglish": "chill, calm down",
+          "meaningVietnamese": "làm lạnh (tha động từ)"
+        },
+        {
+          "id": 211,
+          "reading": "さめる",
+          "kanji": "冷める",
+          "meaningEnglish": "get cold, lose passion",
+          "meaningVietnamese": "nguội đi/mất hứng (tự động từ)"
+        },
+        {
+          "id": 212,
+          "reading": "さます",
+          "kanji": "冷ます",
+          "meaningEnglish": "allow to cool",
+          "meaningVietnamese": "làm nguội (tha động từ)"
+        },
+        {
+          "id": 213,
+          "reading": "もえる",
+          "kanji": "燃える",
+          "meaningEnglish": "burn, be passionate",
+          "meaningVietnamese": "cháy (tự động từ)"
+        },
+        {
+          "id": 214,
+          "reading": "もやす",
+          "kanji": "燃やす",
+          "meaningEnglish": "burn (something)",
+          "meaningVietnamese": "đốt cháy (tha động từ)"
+        },
+        {
+          "id": 215,
+          "reading": "わく",
+          "kanji": "沸く",
+          "meaningEnglish": "boil, be ready",
+          "meaningVietnamese": "sôi/cuồng nhiệt (tự động từ)"
+        },
+        {
+          "id": 216,
+          "reading": "わかす",
+          "kanji": "沸かす",
+          "meaningEnglish": "boil, prepare bath",
+          "meaningVietnamese": "đun sôi/làm cho náo nhiệt (tha động từ)"
+        },
+        {
+          "id": 217,
+          "reading": "なる",
+          "kanji": "鳴る",
+          "meaningEnglish": "ring, rumble",
+          "meaningVietnamese": "kêu/reo/hót (tự động từ)"
+        },
+        {
+          "id": 218,
+          "reading": "ならす",
+          "kanji": "鳴らす",
+          "meaningEnglish": "sound, ring",
+          "meaningVietnamese": "làm cho kêu/thổi còi (tha động từ)"
+        },
+        {
+          "id": 219,
+          "reading": "やくだつ/やくにたつ",
+          "kanji": "役立つ/役に立つ",
+          "meaningEnglish": "be helpful",
+          "meaningVietnamese": "có ích"
+        },
+        {
+          "id": 220,
+          "reading": "やくだてる/やくにたてる",
+          "kanji": "役立てる/役に立てる",
+          "meaningEnglish": "put to use",
+          "meaningVietnamese": "làm cho có ích"
+        }
+      ]
+    },
+    {
+      "lessonName": "Matome 1",
+      "words": [
+        {
+          "id": 221,
+          "reading": "かざり",
+          "kanji": "飾り",
+          "meaningEnglish": "decorations",
+          "meaningVietnamese": "sự trang trí"
+        },
+        {
+          "id": 222,
+          "reading": "あそび",
+          "kanji": "遊び",
+          "meaningEnglish": "game, play",
+          "meaningVietnamese": "trò chơi/sự vui chơi"
+        },
+        {
+          "id": 223,
+          "reading": "あつまり",
+          "kanji": "集まり",
+          "meaningEnglish": "gathering",
+          "meaningVietnamese": "cuộc tập trung/buổi họp mặt"
+        },
+        {
+          "id": 224,
+          "reading": "おしえ",
+          "kanji": "教え",
+          "meaningEnglish": "teachings",
+          "meaningVietnamese": "lời dạy/giáo huấn"
+        },
+        {
+          "id": 225,
+          "reading": "おどり",
+          "kanji": "踊り",
+          "meaningEnglish": "dance",
+          "meaningVietnamese": "điệu nhảy/sự nhảy múa"
+        },
+        {
+          "id": 226,
+          "reading": "おもい",
+          "kanji": "思い",
+          "meaningEnglish": "thoughts, feelings",
+          "meaningVietnamese": "suy nghĩ/tình cảm"
+        },
+        {
+          "id": 227,
+          "reading": "かん考え",
+          "kanji": "考え",
+          "meaningEnglish": "thought, idea",
+          "meaningVietnamese": "ý kiến/tư tưởng"
+        },
+        {
+          "id": 228,
+          "reading": "かたづけ",
+          "kanji": "片づけ",
+          "meaningEnglish": "tidying, disposal",
+          "meaningVietnamese": "sự dọn dẹp"
+        },
+        {
+          "id": 229,
+          "reading": "てつだい",
+          "kanji": "手伝い",
+          "meaningEnglish": "help",
+          "meaningVietnamese": "sự giúp đỡ"
+        },
+        {
+          "id": 230,
+          "reading": "はたらき",
+          "kanji": "働き",
+          "meaningEnglish": "work, function",
+          "meaningVietnamese": "hoạt động/chức năng"
+        },
+        {
+          "id": 231,
+          "reading": "きまり",
+          "kanji": "決まり",
+          "meaningEnglish": "rule, settlement",
+          "meaningVietnamese": "quy định/quyết định"
+        },
+        {
+          "id": 232,
+          "reading": "さわぎ",
+          "kanji": "騒ぎ",
+          "meaningEnglish": "uproar, fuss",
+          "meaningVietnamese": "sự ồn ào/náo loạn"
+        },
+        {
+          "id": 233,
+          "reading": "しらせ",
+          "kanji": "知らせ",
+          "meaningEnglish": "notice, news",
+          "meaningVietnamese": "thông báo/tin tức"
+        },
+        {
+          "id": 234,
+          "reading": "たのみ",
+          "kanji": "頼み",
+          "meaningEnglish": "request, favor",
+          "meaningVietnamese": "sự nhờ vả"
+        },
+        {
+          "id": 235,
+          "reading": "つかれ",
+          "kanji": "疲れ",
+          "meaningEnglish": "fatigue, tiredness",
+          "meaningVietnamese": "sự mệt mỏi"
+        },
+        {
+          "id": 236,
+          "reading": "ちがい",
+          "kanji": "違い",
+          "meaningEnglish": "difference",
+          "meaningVietnamese": "sự khác nhau"
+        },
+        {
+          "id": 237,
+          "reading": "はじめ",
+          "kanji": "始め",
+          "meaningEnglish": "beginning",
+          "meaningVietnamese": "lúc đầu/khởi đầu"
+        },
+        {
+          "id": 238,
+          "reading": "おわり",
+          "kanji": "終わり",
+          "meaningEnglish": "end",
+          "meaningVietnamese": "kết thúc"
+        },
+        {
+          "id": 239,
+          "reading": "つづき",
+          "kanji": "続き",
+          "meaningEnglish": "continuation",
+          "meaningVietnamese": "sự tiếp tục"
+        },
+        {
+          "id": 240,
+          "reading": "くれ",
+          "kanji": "暮れ",
+          "meaningEnglish": "year-end",
+          "meaningVietnamese": "cuối năm"
+        },
+        {
+          "id": 241,
+          "reading": "いき",
+          "kanji": "行き",
+          "meaningEnglish": "going",
+          "meaningVietnamese": "lượt đi"
+        },
+        {
+          "id": 242,
+          "reading": "かえり",
+          "kanji": "帰り",
+          "meaningEnglish": "return",
+          "meaningVietnamese": "lượt về"
+        },
+        {
+          "id": 243,
+          "reading": "いそぎ",
+          "kanji": "急ぎ",
+          "meaningEnglish": "haste, urgent",
+          "meaningVietnamese": "sự khẩn cấp/vội vàng"
+        },
+        {
+          "id": 244,
+          "reading": "おくれ",
+          "kanji": "遅れ",
+          "meaningEnglish": "delay",
+          "meaningVietnamese": "sự chậm trễ"
+        },
+        {
+          "id": 245,
+          "reading": "かし",
+          "kanji": "貸し",
+          "meaningEnglish": "loan, lending",
+          "meaningVietnamese": "sự cho vay"
+        },
+        {
+          "id": 246,
+          "reading": "かり",
+          "kanji": "借り",
+          "meaningEnglish": "debt, borrowing",
+          "meaningVietnamese": "sự vay mượn"
+        },
+        {
+          "id": 247,
+          "reading": "かち",
+          "kanji": "勝ち",
+          "meaningEnglish": "victory",
+          "meaningVietnamese": "chiến thắng"
+        },
+        {
+          "id": 248,
+          "reading": "まけ",
+          "kanji": "負け",
+          "meaningEnglish": "defeat",
+          "meaningVietnamese": "thất bại/trận thua"
+        },
+        {
+          "id": 249,
+          "reading": "むかえ",
+          "kanji": "迎え",
+          "meaningEnglish": "meeting, greeting",
+          "meaningVietnamese": "sự đón rước"
+        },
+        {
+          "id": 250,
+          "reading": "おくり",
+          "kanji": "送り",
+          "meaningEnglish": "sending",
+          "meaningVietnamese": "sự tiễn đưa/gửi"
+        },
+        {
+          "id": 251,
+          "reading": "よび",
+          "kanji": "呼び",
+          "meaningEnglish": "call",
+          "meaningVietnamese": "sự gọi"
+        },
+        {
+          "id": 252,
+          "reading": "よろこび",
+          "kanji": "喜び",
+          "meaningEnglish": "joy, pleasure",
+          "meaningVietnamese": "niềm vui/hân hoan"
+        },
+        {
+          "id": 253,
+          "reading": "たのしみ",
+          "kanji": "楽しみ",
+          "meaningEnglish": "enjoyment, expectation",
+          "meaningVietnamese": "sự vui sướng/mong đợi"
+        },
+        {
+          "id": 254,
+          "reading": "わらい",
+          "kanji": "笑い",
+          "meaningEnglish": "laugh",
+          "meaningVietnamese": "tiếng cười"
+        },
+        {
+          "id": 255,
+          "reading": "おどろき",
+          "kanji": "驚き",
+          "meaningEnglish": "surprise",
+          "meaningVietnamese": "sự kinh ngạc"
+        },
+        {
+          "id": 256,
+          "reading": "いかり",
+          "kanji": "怒り",
+          "meaningEnglish": "anger",
+          "meaningVietnamese": "sự tức giận"
+        },
+        {
+          "id": 257,
+          "reading": "かなしみ",
+          "kanji": "悲しみ",
+          "meaningEnglish": "sadness",
+          "meaningVietnamese": "nỗi buồn"
+        },
+        {
+          "id": 258,
+          "reading": "しあわせ",
+          "kanji": "幸せ",
+          "meaningEnglish": "happiness",
+          "meaningVietnamese": "hạnh phúc"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 03",
+      "words": [
+        {
+          "id": 259,
+          "reading": "わかい",
+          "kanji": "若い",
+          "meaningEnglish": "young",
+          "meaningVietnamese": "trẻ trung"
+        },
+        {
+          "id": 260,
+          "reading": "いそがしい",
+          "kanji": "忙しい",
+          "meaningEnglish": "busy",
+          "meaningVietnamese": "bận rộn"
+        },
+        {
+          "id": 261,
+          "reading": "うれしい",
+          "kanji": "嬉しい",
+          "meaningEnglish": "happy, glad",
+          "meaningVietnamese": "vui mừng"
+        },
+        {
+          "id": 262,
+          "reading": "たのしい",
+          "kanji": "楽しい",
+          "meaningEnglish": "enjoyable",
+          "meaningVietnamese": "vui vẻ"
+        },
+        {
+          "id": 263,
+          "reading": "かなしい",
+          "kanji": "悲しい",
+          "meaningEnglish": "sad",
+          "meaningVietnamese": "buồn bã"
+        },
+        {
+          "id": 264,
+          "reading": "さびしい",
+          "kanji": "寂しい",
+          "meaningEnglish": "lonely",
+          "meaningVietnamese": "cô đơn"
+        },
+        {
+          "id": 265,
+          "reading": "こわい",
+          "kanji": "怖い",
+          "meaningEnglish": "scary",
+          "meaningVietnamese": "đáng sợ"
+        },
+        {
+          "id": 266,
+          "reading": "つらい",
+          "kanji": "辛い",
+          "meaningEnglish": "painful, hard",
+          "meaningVietnamese": "khổ sở/cay đắng"
+        },
+        {
+          "id": 267,
+          "reading": "ねむい",
+          "kanji": "眠い",
+          "meaningEnglish": "sleepy",
+          "meaningVietnamese": "buồn ngủ"
+        },
+        {
+          "id": 268,
+          "reading": "おとなしい",
+          "kanji": "大人しい",
+          "meaningEnglish": "quiet, gentle",
+          "meaningVietnamese": "hiền lành/ngoan ngoãn"
+        },
+        {
+          "id": 269,
+          "reading": "だらしない",
+          "kanji": "だらしない",
+          "meaningEnglish": "sloppy, untidy",
+          "meaningVietnamese": "lôi thôi/luộm thuộm"
+        },
+        {
+          "id": 270,
+          "reading": "ずうずうしい",
+          "kanji": "ずうずうしい",
+          "meaningEnglish": "impudent, cheeky",
+          "meaningVietnamese": "trơ trẽn/vô liêm sỉ"
+        },
+        {
+          "id": 271,
+          "reading": "ずるい",
+          "kanji": "狡い",
+          "meaningEnglish": "sly, cunning",
+          "meaningVietnamese": "xảo quyệt/ranh mãnh"
+        },
+        {
+          "id": 272,
+          "reading": "しつこい",
+          "kanji": "しつこい",
+          "meaningEnglish": "persistent, nagging",
+          "meaningVietnamese": "lằng nhằng/ngoan cố"
+        },
+        {
+          "id": 273,
+          "reading": "みっともない",
+          "kanji": "みっともない",
+          "meaningEnglish": "shameful, indecent",
+          "meaningVietnamese": "đáng xấu hổ/không ra thể thống gì"
+        },
+        {
+          "id": 274,
+          "reading": "きびしい",
+          "kanji": "厳しい",
+          "meaningEnglish": "strict, severe",
+          "meaningVietnamese": "nghiêm khắc"
+        },
+        {
+          "id": 275,
+          "reading": "ばかばかしい",
+          "kanji": "馬鹿馬鹿しい",
+          "meaningEnglish": "absurd, ridiculous",
+          "meaningVietnamese": "ngớ ngẩn/vớ vẩn"
+        },
+        {
+          "id": 276,
+          "reading": "ふさわしい",
+          "kanji": "ふさわしい",
+          "meaningEnglish": "appropriate, suitable",
+          "meaningVietnamese": "phù hợp"
+        },
+        {
+          "id": 277,
+          "reading": "みぐるしい",
+          "kanji": "見苦しい",
+          "meaningEnglish": "unsightly, disgraceful",
+          "meaningVietnamese": "xấu xí/khó coi"
+        },
+        {
+          "id": 278,
+          "reading": "みごと",
+          "kanji": "見事ナ",
+          "meaningEnglish": "splendid, excellent",
+          "meaningVietnamese": "tuyệt vời/ngoạn mục"
+        },
+        {
+          "id": 279,
+          "reading": "ゆうあく",
+          "kanji": "誘惑スル",
+          "meaningEnglish": "temptation",
+          "meaningVietnamese": "cám dỗ/quyến rũ"
+        },
+        {
+          "id": 280,
+          "reading": "こうかい",
+          "kanji": "後悔スル",
+          "meaningEnglish": "regret",
+          "meaningVietnamese": "hối hận"
+        },
+        {
+          "id": 281,
+          "reading": "くやしい",
+          "kanji": "悔しい",
+          "meaningEnglish": "frustrating",
+          "meaningVietnamese": "tiếc nuối/hậm hực"
+        },
+        {
+          "id": 282,
+          "reading": "あやしい",
+          "kanji": "怪しい",
+          "meaningEnglish": "suspicious",
+          "meaningVietnamese": "đáng nghi"
+        },
+        {
+          "id": 283,
+          "reading": "めずらしい",
+          "kanji": "珍しい",
+          "meaningEnglish": "rare",
+          "meaningVietnamese": "hiếm có"
+        },
+        {
+          "id": 284,
+          "reading": "おしい",
+          "kanji": "惜しい",
+          "meaningEnglish": "regrettable, waste",
+          "meaningVietnamese": "đáng tiếc/uổng phí"
+        },
+        {
+          "id": 285,
+          "reading": "すばらしい",
+          "kanji": "素晴らしい",
+          "meaningEnglish": "wonderful",
+          "meaningVietnamese": "tuyệt vời"
+        },
+        {
+          "id": 286,
+          "reading": "こまかい",
+          "kanji": "細かい",
+          "meaningEnglish": "detailed, small",
+          "meaningVietnamese": "chi tiết/nhỏ lẻ"
+        },
+        {
+          "id": 287,
+          "reading": "するどい",
+          "kanji": "鋭い",
+          "meaningEnglish": "sharp",
+          "meaningVietnamese": "sắc bén"
+        },
+        {
+          "id": 288,
+          "reading": "にぶい",
+          "kanji": "鈍い",
+          "meaningEnglish": "dull, slow",
+          "meaningVietnamese": "cùn/chậm chạp"
+        },
+        {
+          "id": 289,
+          "reading": "ぬるい",
+          "kanji": "温い",
+          "meaningEnglish": "lukewarm",
+          "meaningVietnamese": "nguội/âm ấm"
+        },
+        {
+          "id": 290,
+          "reading": "まぶしい",
+          "kanji": "眩しい",
+          "meaningEnglish": "dazzling, radiant",
+          "meaningVietnamese": "chói mắt"
+        },
+        {
+          "id": 291,
+          "reading": "むしあつい",
+          "kanji": "蒸し暑い",
+          "meaningEnglish": "humid and hot",
+          "meaningVietnamese": "oi bức"
+        },
+        {
+          "id": 292,
+          "reading": "せいけつ",
+          "kanji": "清潔ナ",
+          "meaningEnglish": "clean, hygienic",
+          "meaningVietnamese": "sạch sẽ/thanh khiết"
+        },
+        {
+          "id": 293,
+          "reading": "しんせん",
+          "kanji": "新鮮ナ",
+          "meaningEnglish": "fresh",
+          "meaningVietnamese": "tươi mới"
+        },
+        {
+          "id": 294,
+          "reading": "ゆたか",
+          "kanji": "豊かな",
+          "meaningEnglish": "rich, abundant",
+          "meaningVietnamese": "giàu có/phong phú"
+        },
+        {
+          "id": 295,
+          "reading": "りっぱ",
+          "kanji": "立派な",
+          "meaningEnglish": "splendid, fine",
+          "meaningVietnamese": "hào nhoáng/tuyệt vời"
+        },
+        {
+          "id": 296,
+          "reading": "せいかく",
+          "kanji": "正確な",
+          "meaningEnglish": "accurate",
+          "meaningVietnamese": "chính xác"
+        },
+        {
+          "id": 297,
+          "reading": "たしか",
+          "kanji": "確かな",
+          "meaningEnglish": "certain, reliable",
+          "meaningVietnamese": "chắc chắn/đích thực"
+        },
+        {
+          "id": 298,
+          "reading": "じゅうよう",
+          "kanji": "重要な",
+          "meaningEnglish": "important",
+          "meaningVietnamese": "quan trọng"
+        }
+      ]
+    },
+    {
+      "lessonName": "Matome 2",
+      "words": [
+        {
+          "id": 299,
+          "reading": "ふかまる",
+          "kanji": "深まる",
+          "meaningEnglish": "deepen",
+          "meaningVietnamese": "trở nên sâu sắc (tự động từ)"
+        },
+        {
+          "id": 300,
+          "reading": "ふかめる",
+          "kanji": "深める",
+          "meaningEnglish": "deepen something",
+          "meaningVietnamese": "làm sâu sắc thêm (tha động từ)"
+        },
+        {
+          "id": 301,
+          "reading": "たかまる",
+          "kanji": "高まる",
+          "meaningEnglish": "increase, rise",
+          "meaningVietnamese": "tăng cao (tự động từ)"
+        },
+        {
+          "id": 302,
+          "reading": "たかめる",
+          "kanji": "高める",
+          "meaningEnglish": "raise, heighten",
+          "meaningVietnamese": "làm tăng cao (tha động từ)"
+        },
+        {
+          "id": 303,
+          "reading": "つよまる",
+          "kanji": "強まる",
+          "meaningEnglish": "get stronger",
+          "meaningVietnamese": "mạnh lên (tự động từ)"
+        },
+        {
+          "id": 304,
+          "reading": "つよめる",
+          "kanji": "強める",
+          "meaningEnglish": "strengthen",
+          "meaningVietnamese": "làm mạnh thêm (tha động từ)"
+        },
+        {
+          "id": 305,
+          "reading": "よわまる",
+          "kanji": "弱まる",
+          "meaningEnglish": "get weaker",
+          "meaningVietnamese": "yếu đi (tự động từ)"
+        },
+        {
+          "id": 306,
+          "reading": "よわめる",
+          "kanji": "弱める",
+          "meaningEnglish": "weaken",
+          "meaningVietnamese": "làm yếu đi (tha động từ)"
+        },
+        {
+          "id": 307,
+          "reading": "ひろまる",
+          "kanji": "広まる",
+          "meaningEnglish": "spread",
+          "meaningVietnamese": "lan rộng (tự động từ)"
+        },
+        {
+          "id": 308,
+          "reading": "ひろめる",
+          "kanji": "広める",
+          "meaningEnglish": "propagate",
+          "meaningVietnamese": "làm lan rộng (tha động từ)"
+        },
+        {
+          "id": 309,
+          "reading": "まるめる",
+          "kanji": "丸める",
+          "meaningEnglish": "round off",
+          "meaningVietnamese": "vo tròn/cuộn tròn"
+        },
+        {
+          "id": 310,
+          "reading": "ひろげる",
+          "kanji": "広げる",
+          "meaningEnglish": "expand",
+          "meaningVietnamese": "mở rộng/trải rộng"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 04",
+      "words": [
+        {
+          "id": 311,
+          "reading": "じょうたつ",
+          "kanji": "上達スル",
+          "meaningEnglish": "improvement",
+          "meaningVietnamese": "tiến bộ/điêu luyện"
+        },
+        {
+          "id": 312,
+          "reading": "かいふく",
+          "kanji": "回復スル",
+          "meaningEnglish": "recovery",
+          "meaningVietnamese": "hồi phục"
+        },
+        {
+          "id": 313,
+          "reading": "えんじょ",
+          "kanji": "援助スル",
+          "meaningEnglish": "assistance",
+          "meaningVietnamese": "viện trợ/giúp đỡ"
+        },
+        {
+          "id": 314,
+          "reading": "しゅじゅつ",
+          "kanji": "手術スル",
+          "meaningEnglish": "surgery",
+          "meaningVietnamese": "phẫu thuật"
+        },
+        {
+          "id": 315,
+          "reading": "かいしゃく",
+          "kanji": "解釈スル",
+          "meaningEnglish": "interpretation",
+          "meaningVietnamese": "giải thích/hiểu"
+        },
+        {
+          "id": 316,
+          "reading": "かんり",
+          "kanji": "管理スル",
+          "meaningEnglish": "management",
+          "meaningVietnamese": "quản lý"
+        },
+        {
+          "id": 317,
+          "reading": "ていし",
+          "kanji": "停止スル",
+          "meaningEnglish": "stop, halt",
+          "meaningVietnamese": "đình chỉ/dừng"
+        },
+        {
+          "id": 318,
+          "reading": "しゅうり",
+          "kanji": "修理スル",
+          "meaningEnglish": "repair",
+          "meaningVietnamese": "sửa chữa"
+        },
+        {
+          "id": 319,
+          "reading": "かんしょう",
+          "kanji": "鑑賞スル",
+          "meaningEnglish": "appreciation",
+          "meaningVietnamese": "thưởng thức (nghệ thuật)"
+        },
+        {
+          "id": 320,
+          "reading": "けいぞく",
+          "kanji": "継続スル",
+          "meaningEnglish": "continuation",
+          "meaningVietnamese": "kế tục/tiếp tục"
+        },
+        {
+          "id": 321,
+          "reading": "いっち",
+          "kanji": "一致スル",
+          "meaningEnglish": "coincidence, agreement",
+          "meaningVietnamese": "nhất trí/thống nhất"
+        },
+        {
+          "id": 322,
+          "reading": "はんえい",
+          "kanji": "反映スル",
+          "meaningEnglish": "reflection",
+          "meaningVietnamese": "phản ánh"
+        },
+        {
+          "id": 323,
+          "reading": "きふ",
+          "kanji": "寄付スル",
+          "meaningEnglish": "donation",
+          "meaningVietnamese": "quyên góp"
+        },
+        {
+          "id": 324,
+          "reading": "かいけつ",
+          "kanji": "解決スル",
+          "meaningEnglish": "solution",
+          "meaningVietnamese": "giải quyết"
+        },
+        {
+          "id": 325,
+          "reading": "しょうめい",
+          "kanji": "証明スル",
+          "meaningEnglish": "proof",
+          "meaningVietnamese": "chứng minh"
+        },
+        {
+          "id": 326,
+          "reading": "ほしょう",
+          "kanji": "保証スル",
+          "meaningEnglish": "guarantee",
+          "meaningVietnamese": "bảo hành/đảm bảo"
+        },
+        {
+          "id": 327,
+          "reading": "はってん",
+          "kanji": "発展スル",
+          "meaningEnglish": "development",
+          "meaningVietnamese": "phát triển"
+        },
+        {
+          "id": 328,
+          "reading": "かくにん",
+          "kanji": "確認スル",
+          "meaningEnglish": "confirmation",
+          "meaningVietnamese": "xác nhận"
+        },
+        {
+          "id": 329,
+          "reading": "ていしゅつ",
+          "kanji": "提出スル",
+          "meaningEnglish": "submission",
+          "meaningVietnamese": "nộp/đệ trình"
+        },
+        {
+          "id": 330,
+          "reading": "こうかん",
+          "kanji": "交換スル",
+          "meaningEnglish": "exchange",
+          "meaningVietnamese": "trao đổi"
+        },
+        {
+          "id": 331,
+          "reading": "はつめい",
+          "kanji": "発明スル",
+          "meaningEnglish": "invention",
+          "meaningVietnamese": "phát minh"
+        },
+        {
+          "id": 332,
+          "reading": "はっけん",
+          "kanji": "発見スル",
+          "meaningEnglish": "discovery",
+          "meaningVietnamese": "phát hiện"
+        },
+        {
+          "id": 333,
+          "reading": "けいかく",
+          "kanji": "計画スル",
+          "meaningEnglish": "plan",
+          "meaningVietnamese": "kế hoạch"
+        },
+        {
+          "id": 334,
+          "reading": "よやく",
+          "kanji": "予約スル",
+          "meaningEnglish": "reservation",
+          "meaningVietnamese": "đặt trước"
+        },
+        {
+          "id": 335,
+          "reading": "かくにん",
+          "kanji": "確認スル",
+          "meaningEnglish": "check",
+          "meaningVietnamese": "kiểm tra"
+        },
+        {
+          "id": 336,
+          "reading": "ちょうさ",
+          "kanji": "調査スル",
+          "meaningEnglish": "investigation",
+          "meaningVietnamese": "điều tra"
+        },
+        {
+          "id": 337,
+          "reading": "けんとう",
+          "kanji": "検討スル",
+          "meaningEnglish": "consideration",
+          "meaningVietnamese": "xem xét/thảo luận"
+        },
+        {
+          "id": 338,
+          "reading": "りゅうこう",
+          "kanji": "流行スル",
+          "meaningEnglish": "fashion, epidemic",
+          "meaningVietnamese": "thịnh hành/lan rộng"
+        },
+        {
+          "id": 339,
+          "reading": "せんげん",
+          "kanji": "宣言スル",
+          "meaningEnglish": "declaration",
+          "meaningVietnamese": "tuyên ngôn"
+        },
+        {
+          "id": 340,
+          "reading": "きぼう",
+          "kanji": "希望スル",
+          "meaningEnglish": "hope",
+          "meaningVietnamese": "hy vọng"
+        },
+        {
+          "id": 341,
+          "reading": "きたい",
+          "kanji": "期待スル",
+          "meaningEnglish": "expectation",
+          "meaningVietnamese": "kỳ vọng"
+        },
+        {
+          "id": 342,
+          "reading": "よそう",
+          "kanji": "予想スル",
+          "meaningEnglish": "forecast",
+          "meaningVietnamese": "dự đoán"
+        },
+        {
+          "id": 343,
+          "reading": "判断",
+          "kanji": "判断スル",
+          "meaningEnglish": "judgment",
+          "meaningVietnamese": "phán đoán"
+        },
+        {
+          "id": 344,
+          "reading": "決定",
+          "kanji": "決定スル",
+          "meaningEnglish": "decision",
+          "meaningVietnamese": "quyết định"
+        },
+        {
+          "id": 345,
+          "reading": "かいけつ",
+          "kanji": "解決スル",
+          "meaningEnglish": "settlement",
+          "meaningVietnamese": "giải quyết"
+        },
+        {
+          "id": 346,
+          "reading": "かくにん",
+          "kanji": "確認スル",
+          "meaningEnglish": "verification",
+          "meaningVietnamese": "xác minh"
+        },
+        {
+          "id": 347,
+          "reading": "こんざつ",
+          "kanji": "混雑スル",
+          "meaningEnglish": "congestion",
+          "meaningVietnamese": "đông đúc/hỗn loạn"
+        },
+        {
+          "id": 348,
+          "reading": "じゅうたい",
+          "kanji": "渋滞スル",
+          "meaningEnglish": "traffic jam",
+          "meaningVietnamese": "tắc đường"
+        },
+        {
+          "id": 349,
+          "reading": "しょうとつ",
+          "kanji": "衝突スル",
+          "meaningEnglish": "collision",
+          "meaningVietnamese": "xung đột/va chạm"
+        },
+        {
+          "id": 350,
+          "reading": "ひがい",
+          "kanji": "被害",
+          "meaningEnglish": "damage",
+          "meaningVietnamese": "thiệt hại"
+        },
+        {
+          "id": 351,
+          "reading": "じこ",
+          "kanji": "事故",
+          "meaningEnglish": "accident",
+          "meaningVietnamese": "tai nạn"
+        },
+        {
+          "id": 352,
+          "reading": "じけん",
+          "kanji": "事件",
+          "meaningEnglish": "incident",
+          "meaningVietnamese": "vụ việc"
+        },
+        {
+          "id": 353,
+          "reading": "こしょう",
+          "kanji": "故障スル",
+          "meaningEnglish": "breakdown",
+          "meaningVietnamese": "hỏng hóc"
+        },
+        {
+          "id": 354,
+          "reading": "しゅうり",
+          "kanji": "修理スル",
+          "meaningEnglish": "repairing",
+          "meaningVietnamese": "sửa chữa"
+        },
+        {
+          "id": 355,
+          "reading": "ていでん",
+          "kanji": "停電スル",
+          "meaningEnglish": "power outage",
+          "meaningVietnamese": "mất điện"
+        },
+        {
+          "id": 356,
+          "reading": "だんすい",
+          "kanji": "断水スル",
+          "meaningEnglish": "water outage",
+          "meaningVietnamese": "mất nước"
+        },
+        {
+          "id": 357,
+          "reading": "じしん",
+          "kanji": "地震",
+          "meaningEnglish": "earthquake",
+          "meaningVietnamese": "động đất"
+        },
+        {
+          "id": 358,
+          "reading": "かじ",
+          "kanji": "火事",
+          "meaningEnglish": "fire",
+          "meaningVietnamese": "hỏa hoạn"
+        },
+        {
+          "id": 359,
+          "reading": "つなみ",
+          "kanji": "津波",
+          "meaningEnglish": "tsunami",
+          "meaningVietnamese": "sóng thần"
+        },
+        {
+          "id": 360,
+          "reading": "たいふう",
+          "kanji": "台風",
+          "meaningEnglish": "typhoon",
+          "meaningVietnamese": "bão"
+        },
+        {
+          "id": 361,
+          "reading": "あめ",
+          "kanji": "雨",
+          "meaningEnglish": "rain",
+          "meaningVietnamese": "mưa"
+        },
+        {
+          "id": 362,
+          "reading": "かぜ",
+          "kanji": "風",
+          "meaningEnglish": "wind",
+          "meaningVietnamese": "gió"
+        },
+        {
+          "id": 363,
+          "reading": "ゆき",
+          "kanji": "雪",
+          "meaningEnglish": "snow",
+          "meaningVietnamese": "tuyết"
+        },
+        {
+          "id": 364,
+          "reading": "かみなり",
+          "kanji": "雷",
+          "meaningEnglish": "thunder",
+          "meaningVietnamese": "sấm sét"
+        },
+        {
+          "id": 365,
+          "reading": "くも",
+          "kanji": "雲",
+          "meaningEnglish": "cloud",
+          "meaningVietnamese": "mây"
+        },
+        {
+          "id": 366,
+          "reading": "そら",
+          "kanji": "空",
+          "meaningEnglish": "sky",
+          "meaningVietnamese": "bầu trời"
+        },
+        {
+          "id": 367,
+          "reading": "ほし",
+          "kanji": "星",
+          "meaningEnglish": "star",
+          "meaningVietnamese": "ngôi sao"
+        },
+        {
+          "id": 368,
+          "reading": "つき",
+          "kanji": "月",
+          "meaningEnglish": "moon",
+          "meaningVietnamese": "mặt trăng"
+        },
+        {
+          "id": 369,
+          "reading": "たいよう",
+          "kanji": "太陽",
+          "meaningEnglish": "sun",
+          "meaningVietnamese": "mặt trời"
+        },
+        {
+          "id": 370,
+          "reading": "うちゅう",
+          "kanji": "宇宙",
+          "meaningEnglish": "universe",
+          "meaningVietnamese": "vũ trụ"
+        },
+        {
+          "id": 371,
+          "reading": "くうき",
+          "kanji": "空気",
+          "meaningEnglish": "air",
+          "meaningVietnamese": "không khí"
+        },
+        {
+          "id": 372,
+          "reading": "きおん",
+          "kanji": "気温",
+          "meaningEnglish": "air temperature",
+          "meaningVietnamese": "nhiệt độ không khí"
+        },
+        {
+          "id": 373,
+          "reading": "てんき",
+          "kanji": "天気",
+          "meaningEnglish": "weather",
+          "meaningVietnamese": "thời tiết"
+        },
+        {
+          "id": 374,
+          "reading": "きこう",
+          "kanji": "気候",
+          "meaningEnglish": "climate",
+          "meaningVietnamese": "khí hậu"
+        },
+        {
+          "id": 375,
+          "reading": "きせつ",
+          "kanji": "季節",
+          "meaningEnglish": "season",
+          "meaningVietnamese": "mùa"
+        },
+        {
+          "id": 376,
+          "reading": "はる",
+          "kanji": "春",
+          "meaningEnglish": "spring",
+          "meaningVietnamese": "mùa xuân"
+        },
+        {
+          "id": 377,
+          "reading": "なつ",
+          "kanji": "夏",
+          "meaningEnglish": "summer",
+          "meaningVietnamese": "mùa hè"
+        },
+        {
+          "id": 378,
+          "reading": "あき",
+          "kanji": "秋",
+          "meaningEnglish": "autumn",
+          "meaningVietnamese": "mùa thu"
+        },
+        {
+          "id": 379,
+          "reading": "ふゆ",
+          "kanji": "冬",
+          "meaningEnglish": "winter",
+          "meaningVietnamese": "mùa đông"
+        },
+        {
+          "id": 380,
+          "reading": "あらし",
+          "kanji": "嵐",
+          "meaningEnglish": "storm",
+          "meaningVietnamese": "cơn bão/giông"
+        },
+        {
+          "id": 381,
+          "reading": "こうずい",
+          "kanji": "洪水",
+          "meaningEnglish": "flood",
+          "meaningVietnamese": "lũ lụt"
+        },
+        {
+          "id": 382,
+          "reading": "かんそう",
+          "kanji": "乾燥スル",
+          "meaningEnglish": "dryness",
+          "meaningVietnamese": "khô khan"
+        },
+        {
+          "id": 383,
+          "reading": "しつど",
+          "kanji": "湿度",
+          "meaningEnglish": "humidity",
+          "meaningVietnamese": "độ ẩm"
+        },
+        {
+          "id": 384,
+          "reading": "しっけ",
+          "kanji": "湿気",
+          "meaningEnglish": "moisture",
+          "meaningVietnamese": "hơi ẩm"
+        },
+        {
+          "id": 385,
+          "reading": "ゆれ",
+          "kanji": "揺れ",
+          "meaningEnglish": "shaking",
+          "meaningVietnamese": "sự rung lắc"
+        },
+        {
+          "id": 386,
+          "reading": "しょくぶつ",
+          "kanji": "植物",
+          "meaningEnglish": "plant",
+          "meaningVietnamese": "thực vật"
+        },
+        {
+          "id": 387,
+          "reading": "どうぶつ",
+          "kanji": "動物",
+          "meaningEnglish": "animal",
+          "meaningVietnamese": "động vật"
+        },
+        {
+          "id": 388,
+          "reading": "せいぶつ",
+          "kanji": "生物",
+          "meaningEnglish": "living creature",
+          "meaningVietnamese": "sinh vật"
+        },
+        {
+          "id": 389,
+          "reading": "やせい",
+          "kanji": "野生",
+          "meaningEnglish": "wild",
+          "meaningVietnamese": "hoang dã"
+        },
+        {
+          "id": 390,
+          "reading": "しぜん",
+          "kanji": "自然",
+          "meaningEnglish": "nature",
+          "meaningVietnamese": "tự nhiên"
+        },
+        {
+          "id": 391,
+          "reading": "ちきゅう",
+          "kanji": "地球",
+          "meaningEnglish": "earth",
+          "meaningVietnamese": "trái đất"
+        },
+        {
+          "id": 392,
+          "reading": "かいがん",
+          "kanji": "海岸",
+          "meaningEnglish": "coast",
+          "meaningVietnamese": "bờ biển"
+        },
+        {
+          "id": 393,
+          "reading": "すいぜん",
+          "kanji": "森林",
+          "meaningEnglish": "forest",
+          "meaningVietnamese": "rừng"
+        },
+        {
+          "id": 394,
+          "reading": "さばく",
+          "kanji": "砂漠",
+          "meaningEnglish": "desert",
+          "meaningVietnamese": "sa mạc"
+        },
+        {
+          "id": 395,
+          "reading": "しげん",
+          "kanji": "資源",
+          "meaningEnglish": "resources",
+          "meaningVietnamese": "tài nguyên"
+        },
+        {
+          "id": 396,
+          "reading": "かんきょう",
+          "kanji": "環境",
+          "meaningEnglish": "environment",
+          "meaningVietnamese": "môi trường"
+        },
+        {
+          "id": 397,
+          "reading": "ほご",
+          "kanji": "保護スル",
+          "meaningEnglish": "protection",
+          "meaningVietnamese": "bảo hộ/bảo vệ"
+        },
+        {
+          "id": 398,
+          "reading": "おせん",
+          "kanji": "汚染スル",
+          "meaningEnglish": "pollution",
+          "meaningVietnamese": "ô nhiễm"
+        },
+        {
+          "id": 399,
+          "reading": "はかい",
+          "kanji": "破壊スル",
+          "meaningEnglish": "destruction",
+          "meaningVietnamese": "phá hoại"
+        },
+        {
+          "id": 400,
+          "reading": "そんちょう",
+          "kanji": "尊重スル",
+          "meaningEnglish": "respect",
+          "meaningVietnamese": "tôn trọng"
+        },
+        {
+          "id": 401,
+          "reading": "たいさく",
+          "kanji": "対策",
+          "meaningEnglish": "measure, countermeasure",
+          "meaningVietnamese": "đối sách"
+        },
+        {
+          "id": 402,
+          "reading": "かいけつ",
+          "kanji": "解決",
+          "meaningEnglish": "solution",
+          "meaningVietnamese": "giải quyết"
+        },
+        {
+          "id": 403,
+          "reading": "ほうほう",
+          "kanji": "方法",
+          "meaningEnglish": "method",
+          "meaningVietnamese": "phương pháp"
+        },
+        {
+          "id": 404,
+          "reading": "けっか",
+          "kanji": "結果",
+          "meaningEnglish": "result",
+          "meaningVietnamese": "kết quả"
+        },
+        {
+          "id": 405,
+          "reading": "げんいん",
+          "kanji": "原因",
+          "meaningEnglish": "cause",
+          "meaningVietnamese": "nguyên nhân"
+        },
+        {
+          "id": 406,
+          "reading": "えいきょう",
+          "kanji": "影響スル",
+          "meaningEnglish": "influence",
+          "meaningVietnamese": "ảnh hưởng"
+        },
+        {
+          "id": 407,
+          "reading": "りゆう",
+          "kanji": "理由",
+          "meaningEnglish": "reason",
+          "meaningVietnamese": "lý do"
+        },
+        {
+          "id": 408,
+          "reading": "ばあい",
+          "kanji": "場合",
+          "meaningEnglish": "case, situation",
+          "meaningVietnamese": "trường hợp"
+        },
+        {
+          "id": 409,
+          "reading": "じょうきょう",
+          "kanji": "状況",
+          "meaningEnglish": "status, situation",
+          "meaningVietnamese": "tình trạng"
+        },
+        {
+          "id": 410,
+          "reading": "げんじょう",
+          "kanji": "現状",
+          "meaningEnglish": "current state",
+          "meaningVietnamese": "hiện trạng"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 05",
+      "words": [
+        {
+          "id": 411,
+          "reading": "はじまる",
+          "kanji": "始まる",
+          "meaningEnglish": "begin",
+          "meaningVietnamese": "bắt đầu (tự động từ)"
+        },
+        {
+          "id": 412,
+          "reading": "はじめる",
+          "kanji": "始める",
+          "meaningEnglish": "start something",
+          "meaningVietnamese": "bắt đầu (tha động từ)"
+        },
+        {
+          "id": 413,
+          "reading": "おわる",
+          "kanji": "終わる",
+          "meaningEnglish": "end",
+          "meaningVietnamese": "kết thúc (tự động từ)"
+        },
+        {
+          "id": 414,
+          "reading": "おえる",
+          "kanji": "終える",
+          "meaningEnglish": "finish something",
+          "meaningVietnamese": "kết thúc (tha động từ)"
+        },
+        {
+          "id": 415,
+          "reading": "きまる",
+          "kanji": "決まる",
+          "meaningEnglish": "be decided",
+          "meaningVietnamese": "được quyết định (tự động từ)"
+        },
+        {
+          "id": 416,
+          "reading": "きめる",
+          "kanji": "決める",
+          "meaningEnglish": "decide",
+          "meaningVietnamese": "quyết định (tha động từ)"
+        },
+        {
+          "id": 417,
+          "reading": "つづく",
+          "kanji": "続く",
+          "meaningEnglish": "continue",
+          "meaningVietnamese": "tiếp tục (tự động từ)"
+        },
+        {
+          "id": 418,
+          "reading": "つづける",
+          "kanji": "続ける",
+          "meaningEnglish": "continue something",
+          "meaningVietnamese": "tiếp tục (tha động từ)"
+        },
+        {
+          "id": 419,
+          "reading": "みつかる",
+          "kanji": "見つかる",
+          "meaningEnglish": "be found",
+          "meaningVietnamese": "được tìm thấy (tự động từ)"
+        },
+        {
+          "id": 420,
+          "reading": "みつける",
+          "kanji": "見つける",
+          "meaningEnglish": "find something",
+          "meaningVietnamese": "tìm thấy (tha động từ)"
+        },
+        {
+          "id": 421,
+          "reading": "なおる",
+          "kanji": "直る",
+          "meaningEnglish": "be repaired",
+          "meaningVietnamese": "được sửa (tự động từ)"
+        },
+        {
+          "id": 422,
+          "reading": "なおす",
+          "kanji": "直す",
+          "meaningEnglish": "repair something",
+          "meaningVietnamese": "sửa (tha động từ)"
+        },
+        {
+          "id": 423,
+          "reading": "なおる",
+          "kanji": "治る",
+          "meaningEnglish": "be cured",
+          "meaningVietnamese": "khỏi bệnh (tự động từ)"
+        },
+        {
+          "id": 424,
+          "reading": "なおす",
+          "kanji": "治す",
+          "meaningEnglish": "cure someone",
+          "meaningVietnamese": "chữa bệnh (tha động từ)"
+        },
+        {
+          "id": 425,
+          "reading": "あがる",
+          "kanji": "上がる",
+          "meaningEnglish": "go up",
+          "meaningVietnamese": "lên/tăng lên (tự động từ)"
+        },
+        {
+          "id": 426,
+          "reading": "あげる",
+          "kanji": "上げる",
+          "meaningEnglish": "raise something",
+          "meaningVietnamese": "nâng lên/tăng lên (tha động từ)"
+        },
+        {
+          "id": 427,
+          "reading": "さがる",
+          "kanji": "下がる",
+          "meaningEnglish": "go down",
+          "meaningVietnamese": "xuống/giảm xuống (tự động từ)"
+        },
+        {
+          "id": 428,
+          "reading": "さげる",
+          "kanji": "下げる",
+          "meaningEnglish": "lower something",
+          "meaningVietnamese": "hạ xuống/giảm xuống (tha động từ)"
+        },
+        {
+          "id": 429,
+          "reading": "つまる",
+          "kanji": "詰まる",
+          "meaningEnglish": "be clogged",
+          "meaningVietnamese": "bị tắc/bị nghẽn (tự động từ)"
+        },
+        {
+          "id": 430,
+          "reading": "つめる",
+          "kanji": "詰める",
+          "meaningEnglish": "stuff, pack",
+          "meaningVietnamese": "nhồi/nhét (tha động từ)"
+        },
+        {
+          "id": 431,
+          "reading": "うまる",
+          "kanji": "埋まる",
+          "meaningEnglish": "be buried",
+          "meaningVietnamese": "bị chôn vùi (tự động từ)"
+        },
+        {
+          "id": 432,
+          "reading": "うめる",
+          "kanji": "埋める",
+          "meaningEnglish": "bury something",
+          "meaningVietnamese": "chôn/lấp (tha động từ)"
+        },
+        {
+          "id": 433,
+          "reading": "あく",
+          "kanji": "開く",
+          "meaningEnglish": "be open",
+          "meaningVietnamese": "mở (tự động từ)"
+        },
+        {
+          "id": 434,
+          "reading": "あける",
+          "kanji": "開ける",
+          "meaningEnglish": "open something",
+          "meaningVietnamese": "mở (tha động từ)"
+        },
+        {
+          "id": 435,
+          "reading": "しまる",
+          "kanji": "閉まる",
+          "meaningEnglish": "be closed",
+          "meaningVietnamese": "đóng (tự động từ)"
+        },
+        {
+          "id": 436,
+          "reading": "しめる",
+          "kanji": "閉める",
+          "meaningEnglish": "close something",
+          "meaningVietnamese": "đóng (tha động từ)"
+        },
+        {
+          "id": 437,
+          "reading": "つく",
+          "kanji": "点く",
+          "meaningEnglish": "be lit",
+          "meaningVietnamese": "được thắp sáng (tự động từ)"
+        },
+        {
+          "id": 438,
+          "reading": "つける",
+          "kanji": "点ける",
+          "meaningEnglish": "light something",
+          "meaningVietnamese": "thắp sáng/bật điện (tha động từ)"
+        },
+        {
+          "id": 439,
+          "reading": "きえる",
+          "kanji": "消える",
+          "meaningEnglish": "go out, vanish",
+          "meaningVietnamese": "tắt/biến mất (tự động từ)"
+        },
+        {
+          "id": 440,
+          "reading": "けす",
+          "kanji": "消す",
+          "meaningEnglish": "turn off, erase",
+          "meaningVietnamese": "tắt/xóa (tha động từ)"
+        },
+        {
+          "id": 441,
+          "reading": "こわれる",
+          "kanji": "壊れる",
+          "meaningEnglish": "break",
+          "meaningVietnamese": "bị hỏng/vỡ (tự động từ)"
+        },
+        {
+          "id": 442,
+          "reading": "こわす",
+          "kanji": "壊す",
+          "meaningEnglish": "break something",
+          "meaningVietnamese": "làm hỏng/phá vỡ (tha động từ)"
+        },
+        {
+          "id": 443,
+          "reading": "われる",
+          "kanji": "割れる",
+          "meaningEnglish": "crack",
+          "meaningVietnamese": "bị nứt/vỡ (tự động từ)"
+        },
+        {
+          "id": 444,
+          "reading": "わる",
+          "kanji": "割る",
+          "meaningEnglish": "split something",
+          "meaningVietnamese": "chia nhỏ/làm vỡ (tha động từ)"
+        },
+        {
+          "id": 445,
+          "reading": "おれる",
+          "kanji": "折れる",
+          "meaningEnglish": "snap",
+          "meaningVietnamese": "bị gãy (tự động từ)"
+        },
+        {
+          "id": 446,
+          "reading": "おる",
+          "kanji": "折る",
+          "meaningEnglish": "fold, break something",
+          "meaningVietnamese": "làm gãy/bẻ (tha động từ)"
+        },
+        {
+          "id": 447,
+          "reading": "やぶれる",
+          "kanji": "破れる",
+          "meaningEnglish": "be torn",
+          "meaningVietnamese": "bị rách (tự động từ)"
+        },
+        {
+          "id": 448,
+          "reading": "やぶる",
+          "kanji": "破る",
+          "meaningEnglish": "tear something",
+          "meaningVietnamese": "làm rách (tha động từ)"
+        },
+        {
+          "id": 449,
+          "reading": "よごれる",
+          "kanji": "汚れる",
+          "meaningEnglish": "get dirty",
+          "meaningVietnamese": "bị bẩn (tự động từ)"
+        },
+        {
+          "id": 450,
+          "reading": "よごす",
+          "kanji": "汚す",
+          "meaningEnglish": "make dirty",
+          "meaningVietnamese": "làm bẩn (tha động từ)"
+        },
+        {
+          "id": 451,
+          "reading": "ぬれる",
+          "kanji": "濡れる",
+          "meaningEnglish": "get wet",
+          "meaningVietnamese": "bị ướt (tự động từ)"
+        },
+        {
+          "id": 452,
+          "reading": "ぬらす",
+          "kanji": "濡らす",
+          "meaningEnglish": "make wet",
+          "meaningVietnamese": "làm ướt (tha động từ)"
+        },
+        {
+          "id": 453,
+          "reading": "うごく",
+          "kanji": "動く",
+          "meaningEnglish": "move",
+          "meaningVietnamese": "di chuyển (tự động từ)"
+        },
+        {
+          "id": 454,
+          "reading": "うごかす",
+          "kanji": "動かす",
+          "meaningEnglish": "move something",
+          "meaningVietnamese": "làm di chuyển (tha động từ)"
+        },
+        {
+          "id": 455,
+          "reading": "かわく",
+          "kanji": "乾く",
+          "meaningEnglish": "become dry",
+          "meaningVietnamese": "khô (tự động từ)"
+        },
+        {
+          "id": 456,
+          "reading": "かわかす",
+          "kanji": "乾かす",
+          "meaningEnglish": "dry something",
+          "meaningVietnamese": "làm khô (tha động từ)"
+        },
+        {
+          "id": 457,
+          "reading": "とおる",
+          "kanji": "通る",
+          "meaningEnglish": "pass through",
+          "meaningVietnamese": "đi ngang qua (tự động từ)"
+        },
+        {
+          "id": 458,
+          "reading": "とおす",
+          "kanji": "通す",
+          "meaningEnglish": "let through",
+          "meaningVietnamese": "cho đi qua (tha động từ)"
+        },
+        {
+          "id": 459,
+          "reading": "おこる",
+          "kanji": "起こる",
+          "meaningEnglish": "happen, occur",
+          "meaningVietnamese": "xảy ra (tự động từ)"
+        },
+        {
+          "id": 460,
+          "reading": "おこす",
+          "kanji": "起こす",
+          "meaningEnglish": "cause something",
+          "meaningVietnamese": "gây ra (tha động từ)"
+        },
+        {
+          "id": 461,
+          "reading": "ながれる",
+          "kanji": "流れる",
+          "meaningEnglish": "flow",
+          "meaningVietnamese": "chảy (tự động từ)"
+        },
+        {
+          "id": 462,
+          "reading": "ながす",
+          "kanji": "流す",
+          "meaningEnglish": "pour, shed",
+          "meaningVietnamese": "làm chảy/xả (tha động từ)"
+        },
+        {
+          "id": 463,
+          "reading": "ぬける",
+          "kanji": "抜ける",
+          "meaningEnglish": "fall out",
+          "meaningVietnamese": "bị tuột/rơi ra (tự động từ)"
+        },
+        {
+          "id": 464,
+          "reading": "ぬく",
+          "kanji": "抜く",
+          "meaningEnglish": "extract something",
+          "meaningVietnamese": "rút ra/nhổ ra (tha động từ)"
+        },
+        {
+          "id": 465,
+          "reading": "きれる",
+          "kanji": "切れる",
+          "meaningEnglish": "be cut",
+          "meaningVietnamese": "bị đứt/cắt (tự động từ)"
+        },
+        {
+          "id": 466,
+          "reading": "きる",
+          "kanji": "切る",
+          "meaningEnglish": "cut something",
+          "meaningVietnamese": "cắt/ngắt (tha động từ)"
+        },
+        {
+          "id": 467,
+          "reading": "うれる",
+          "kanji": "売れる",
+          "meaningEnglish": "sell well",
+          "meaningVietnamese": "bán chạy (tự động từ)"
+        },
+        {
+          "id": 468,
+          "reading": "うる",
+          "kanji": "売る",
+          "meaningEnglish": "sell something",
+          "meaningVietnamese": "bán (tha động từ)"
+        },
+        {
+          "id": 469,
+          "reading": "とどく",
+          "kanji": "届く",
+          "meaningEnglish": "reach, be delivered",
+          "meaningVietnamese": "được gửi đến (tự động từ)"
+        },
+        {
+          "id": 470,
+          "reading": "とどける",
+          "kanji": "届ける",
+          "meaningEnglish": "deliver something",
+          "meaningVietnamese": "đưa đến/gửi đến (tha động từ)"
+        },
+        {
+          "id": 471,
+          "reading": "たまる",
+          "kanji": "溜まる",
+          "meaningEnglish": "accumulate",
+          "meaningVietnamese": "đọng lại/tích tụ (tự động từ)"
+        },
+        {
+          "id": 472,
+          "reading": "ためる",
+          "kanji": "溜める",
+          "meaningEnglish": "collect, save",
+          "meaningVietnamese": "tích góp/lưu lại (tha động từ)"
+        },
+        {
+          "id": 473,
+          "reading": "かさなる",
+          "kanji": "重なる",
+          "meaningEnglish": "overlap",
+          "meaningVietnamese": "chồng chất (tự động từ)"
+        },
+        {
+          "id": 474,
+          "reading": "かさねる",
+          "kanji": "重ねる",
+          "meaningEnglish": "pile up",
+          "meaningVietnamese": "xếp chồng lên (tha động từ)"
+        },
+        {
+          "id": 475,
+          "reading": "つながる",
+          "kanji": "繋がる",
+          "meaningEnglish": "be connected",
+          "meaningVietnamese": "được kết nối (tự động từ)"
+        },
+        {
+          "id": 476,
+          "reading": "つなげる",
+          "kanji": "繋げる",
+          "meaningEnglish": "connect something",
+          "meaningVietnamese": "kết nối (tha động từ)"
+        },
+        {
+          "id": 477,
+          "reading": "そだつ",
+          "kanji": "育つ",
+          "meaningEnglish": "grow up",
+          "meaningVietnamese": "lớn lên (tự động từ)"
+        },
+        {
+          "id": 478,
+          "reading": "そだてる",
+          "kanji": "育てる",
+          "meaningEnglish": "raise something",
+          "meaningVietnamese": "nuôi nấng (tha động từ)"
+        },
+        {
+          "id": 479,
+          "reading": "ふえる",
+          "kanji": "増える",
+          "meaningEnglish": "increase",
+          "meaningVietnamese": "tăng lên (tự động từ)"
+        },
+        {
+          "id": 480,
+          "reading": "ふやす",
+          "kanji": "増やす",
+          "meaningEnglish": "increase something",
+          "meaningVietnamese": "làm tăng lên (tha động từ)"
+        },
+        {
+          "id": 481,
+          "reading": "へる",
+          "kanji": "減る",
+          "meaningEnglish": "decrease",
+          "meaningVietnamese": "giảm đi (tự động từ)"
+        },
+        {
+          "id": 482,
+          "reading": "へらす",
+          "kanji": "減らす",
+          "meaningEnglish": "decrease something",
+          "meaningVietnamese": "làm giảm đi (tha động từ)"
+        },
+        {
+          "id": 483,
+          "reading": "かわる",
+          "kanji": "変わる",
+          "meaningEnglish": "change",
+          "meaningVietnamese": "thay đổi (tự động từ)"
+        },
+        {
+          "id": 484,
+          "reading": "かえる",
+          "kanji": "変える",
+          "meaningEnglish": "change something",
+          "meaningVietnamese": "làm thay đổi (tha động từ)"
+        },
+        {
+          "id": 485,
+          "reading": "かわる",
+          "kanji": "代わる",
+          "meaningEnglish": "be replaced",
+          "meaningVietnamese": "thay thế (tự động từ)"
+        },
+        {
+          "id": 486,
+          "reading": "かえる",
+          "kanji": "代える",
+          "meaningEnglish": "replace something",
+          "meaningVietnamese": "làm thay thế (tha động từ)"
+        },
+        {
+          "id": 487,
+          "reading": "きれる",
+          "kanji": "切れる",
+          "meaningEnglish": "expire",
+          "meaningVietnamese": "hết hạn (tự động từ)"
+        },
+        {
+          "id": 488,
+          "reading": "きる",
+          "kanji": "切る",
+          "meaningEnglish": "cut off",
+          "meaningVietnamese": "ngắt quãng (tha động từ)"
+        },
+        {
+          "id": 489,
+          "reading": "まざる",
+          "kanji": "混ざる",
+          "meaningEnglish": "be mixed",
+          "meaningVietnamese": "bị trộn lẫn (tự động từ)"
+        },
+        {
+          "id": 490,
+          "reading": "まぜる",
+          "kanji": "混ぜる",
+          "meaningEnglish": "mix something",
+          "meaningVietnamese": "trộn (tha động từ)"
+        },
+        {
+          "id": 491,
+          "reading": "こぼれる",
+          "kanji": "零れる",
+          "meaningEnglish": "be spilled",
+          "meaningVietnamese": "bị trào ra (tự động từ)"
+        },
+        {
+          "id": 492,
+          "reading": "こぼす",
+          "kanji": "零す",
+          "meaningEnglish": "spill something",
+          "meaningVietnamese": "làm đổ (tha động từ)"
+        },
+        {
+          "id": 493,
+          "reading": "わく",
+          "kanji": "沸く",
+          "meaningEnglish": "be boiled",
+          "meaningVietnamese": "sôi (tự động từ)"
+        },
+        {
+          "id": 494,
+          "reading": "わかす",
+          "kanji": "沸かす",
+          "meaningEnglish": "boil something",
+          "meaningVietnamese": "đun sôi (tha động từ)"
+        },
+        {
+          "id": 495,
+          "reading": "かかる",
+          "kanji": "掛かる",
+          "meaningEnglish": "be covered",
+          "meaningVietnamese": "được phủ (tự động từ)"
+        },
+        {
+          "id": 496,
+          "reading": "かける",
+          "kanji": "掛ける",
+          "meaningEnglish": "cover something",
+          "meaningVietnamese": "phủ lên (tha động từ)"
+        },
+        {
+          "id": 497,
+          "reading": "のる",
+          "kanji": "載る",
+          "meaningEnglish": "be placed on",
+          "meaningVietnamese": "được đăng/được đặt (tự động từ)"
+        },
+        {
+          "id": 498,
+          "reading": "のせる",
+          "kanji": "載せる",
+          "meaningEnglish": "place something on",
+          "meaningVietnamese": "đăng lên/đặt lên (tha động từ)"
+        },
+        {
+          "id": 499,
+          "reading": "そろう",
+          "kanji": "揃う",
+          "meaningEnglish": "be gathered",
+          "meaningVietnamese": "được tập hợp đầy đủ (tự động từ)"
+        },
+        {
+          "id": 500,
+          "reading": "そろえる",
+          "kanji": "揃える",
+          "meaningEnglish": "gather something",
+          "meaningVietnamese": "tập hợp lại (tha động từ)"
+        },
+        {
+          "id": 501,
+          "reading": "あつまる",
+          "kanji": "集まる",
+          "meaningEnglish": "be gathered",
+          "meaningVietnamese": "tụ tập (tự động từ)"
+        },
+        {
+          "id": 502,
+          "reading": "あつめる",
+          "kanji": "集める",
+          "meaningEnglish": "gather things",
+          "meaningVietnamese": "thu thập (tha động từ)"
+        },
+        {
+          "id": 503,
+          "reading": "ひろがる",
+          "kanji": "広がる",
+          "meaningEnglish": "spread out",
+          "meaningVietnamese": "lan rộng (tự động từ)"
+        },
+        {
+          "id": 504,
+          "reading": "ひろげる",
+          "kanji": "広げる",
+          "meaningEnglish": "extend something",
+          "meaningVietnamese": "mở rộng (tha động từ)"
+        },
+        {
+          "id": 505,
+          "reading": "かたまる",
+          "kanji": "固まる",
+          "meaningEnglish": "harden",
+          "meaningVietnamese": "đông cứng (tự động từ)"
+        },
+        {
+          "id": 506,
+          "reading": "かためる",
+          "kanji": "固める",
+          "meaningEnglish": "make hard",
+          "meaningVietnamese": "làm đông cứng (tha động từ)"
+        },
+        {
+          "id": 507,
+          "reading": "みだれる",
+          "kanji": "乱れる",
+          "meaningEnglish": "be confused",
+          "meaningVietnamese": "bị xáo trộn (tự động từ)"
+        },
+        {
+          "id": 508,
+          "reading": "みだす",
+          "kanji": "乱す",
+          "meaningEnglish": "disturb something",
+          "meaningVietnamese": "làm xáo trộn (tha động từ)"
+        },
+        {
+          "id": 509,
+          "reading": "はずれる",
+          "kanji": "外れる",
+          "meaningEnglish": "be disconnected",
+          "meaningVietnamese": "bị tuột ra (tự động từ)"
+        },
+        {
+          "id": 510,
+          "reading": "はずす",
+          "kanji": "外す",
+          "meaningEnglish": "take off something",
+          "meaningVietnamese": "tháo ra/bỏ ra (tha động từ)"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 06",
+      "words": [
+        {
+          "id": 511,
+          "reading": "コンピュータ",
+          "kanji": "コンピュータ",
+          "meaningEnglish": "computer",
+          "meaningVietnamese": "máy tính"
+        },
+        {
+          "id": 512,
+          "reading": "インターネット",
+          "kanji": "インターネット",
+          "meaningEnglish": "internet",
+          "meaningVietnamese": "mạng internet"
+        },
+        {
+          "id": 513,
+          "reading": "メール",
+          "kanji": "メール",
+          "meaningEnglish": "email",
+          "meaningVietnamese": "thư điện tử"
+        },
+        {
+          "id": 514,
+          "reading": "ホームページ",
+          "kanji": "ホームページ",
+          "meaningEnglish": "homepage",
+          "meaningVietnamese": "trang chủ"
+        },
+        {
+          "id": 515,
+          "reading": "ニュース",
+          "kanji": "ニュース",
+          "meaningEnglish": "news",
+          "meaningVietnamese": "tin tức"
+        },
+        {
+          "id": 516,
+          "reading": "テレビ",
+          "kanji": "テレビ",
+          "meaningEnglish": "television",
+          "meaningVietnamese": "vô tuyến"
+        },
+        {
+          "id": 517,
+          "reading": "ラジオ",
+          "kanji": "ラジオ",
+          "meaningEnglish": "radio",
+          "meaningVietnamese": "đài phát thanh"
+        },
+        {
+          "id": 518,
+          "reading": "カメラ",
+          "kanji": "カメラ",
+          "meaningEnglish": "camera",
+          "meaningVietnamese": "máy ảnh"
+        },
+        {
+          "id": 519,
+          "reading": "ビデオ",
+          "kanji": "ビデオ",
+          "meaningEnglish": "video",
+          "meaningVietnamese": "băng video"
+        },
+        {
+          "id": 520,
+          "reading": "レコーダー",
+          "kanji": "レコーダー",
+          "meaningEnglish": "recorder",
+          "meaningVietnamese": "máy ghi âm"
+        },
+        {
+          "id": 521,
+          "reading": "コピー",
+          "kanji": "コピー",
+          "meaningEnglish": "copy",
+          "meaningVietnamese": "bản sao"
+        },
+        {
+          "id": 522,
+          "reading": "ノート",
+          "kanji": "ノート",
+          "meaningEnglish": "notebook",
+          "meaningVietnamese": "vở/sổ tay"
+        },
+        {
+          "id": 523,
+          "reading": "ペン",
+          "kanji": "ペン",
+          "meaningEnglish": "pen",
+          "meaningVietnamese": "bút"
+        },
+        {
+          "id": 524,
+          "reading": "サイン",
+          "kanji": "サイン",
+          "meaningEnglish": "signature, sign",
+          "meaningVietnamese": "chữ ký"
+        },
+        {
+          "id": 525,
+          "reading": "レポート",
+          "kanji": "レポート",
+          "meaningEnglish": "report",
+          "meaningVietnamese": "báo cáo"
+        },
+        {
+          "id": 526,
+          "reading": "テキスト",
+          "kanji": "テキスト",
+          "meaningEnglish": "textbook",
+          "meaningVietnamese": "giáo trình"
+        },
+        {
+          "id": 527,
+          "reading": "クラス",
+          "kanji": "クラス",
+          "meaningEnglish": "class",
+          "meaningVietnamese": "lớp học"
+        },
+        {
+          "id": 528,
+          "reading": "チーム",
+          "kanji": "チーム",
+          "meaningEnglish": "team",
+          "meaningVietnamese": "đội"
+        },
+        {
+          "id": 529,
+          "reading": "メンバー",
+          "kanji": "メンバー",
+          "meaningEnglish": "member",
+          "meaningVietnamese": "thành viên"
+        },
+        {
+          "id": 530,
+          "reading": "ルール",
+          "kanji": "ルール",
+          "meaningEnglish": "rule",
+          "meaningVietnamese": "quy tắc"
+        },
+        {
+          "id": 531,
+          "reading": "マナー",
+          "kanji": "マナー",
+          "meaningEnglish": "manners",
+          "meaningVietnamese": "cách cư xử"
+        },
+        {
+          "id": 532,
+          "reading": "ミス",
+          "kanji": "ミス",
+          "meaningEnglish": "mistake",
+          "meaningVietnamese": "lỗi"
+        },
+        {
+          "id": 533,
+          "reading": "ショック",
+          "kanji": "ショック",
+          "meaningEnglish": "shock",
+          "meaningVietnamese": "cú sốc"
+        },
+        {
+          "id": 534,
+          "reading": "チャンス",
+          "kanji": "チャンス",
+          "meaningEnglish": "chance",
+          "meaningVietnamese": "cơ hội"
+        },
+        {
+          "id": 535,
+          "reading": "アドバイス",
+          "kanji": "アドバイス",
+          "meaningEnglish": "advice",
+          "meaningVietnamese": "lời khuyên"
+        },
+        {
+          "id": 536,
+          "reading": "トラブル",
+          "kanji": "トラブル",
+          "meaningEnglish": "trouble",
+          "meaningVietnamese": "rắc rối"
+        },
+        {
+          "id": 537,
+          "reading": "ストレス",
+          "kanji": "ストレス",
+          "meaningEnglish": "stress",
+          "meaningVietnamese": "căng thẳng"
+        },
+        {
+          "id": 538,
+          "reading": "プラス",
+          "kanji": "プラス",
+          "meaningEnglish": "plus",
+          "meaningVietnamese": "cộng/thêm"
+        },
+        {
+          "id": 539,
+          "reading": "マイナス",
+          "kanji": "マイナス",
+          "meaningEnglish": "minus",
+          "meaningVietnamese": "trừ/bớt"
+        },
+        {
+          "id": 540,
+          "reading": "イメージ",
+          "kanji": "イメージ",
+          "meaningEnglish": "image",
+          "meaningVietnamese": "hình ảnh/tưởng tượng"
+        },
+        {
+          "id": 541,
+          "reading": "デザイン",
+          "kanji": "デザイン",
+          "meaningEnglish": "design",
+          "meaningVietnamese": "thiết kế"
+        },
+        {
+          "id": 542,
+          "reading": "スタイル",
+          "kanji": "スタイル",
+          "meaningEnglish": "style",
+          "meaningVietnamese": "phong cách"
+        },
+        {
+          "id": 543,
+          "reading": "ブランド",
+          "kanji": "ブランド",
+          "meaningEnglish": "brand",
+          "meaningVietnamese": "thương hiệu"
+        },
+        {
+          "id": 544,
+          "reading": "タイプ",
+          "kanji": "タイプ",
+          "meaningEnglish": "type",
+          "meaningVietnamese": "kiểu/loại"
+        },
+        {
+          "id": 545,
+          "reading": "モデル",
+          "kanji": "モデル",
+          "meaningEnglish": "model",
+          "meaningVietnamese": "mẫu mã/người mẫu"
+        },
+        {
+          "id": 546,
+          "reading": "オリジナル",
+          "kanji": "オリジナル",
+          "meaningEnglish": "original",
+          "meaningVietnamese": "nguyên bản"
+        },
+        {
+          "id": 547,
+          "reading": "カタログ",
+          "kanji": "カタログ",
+          "meaningEnglish": "catalog",
+          "meaningVietnamese": "danh mục"
+        },
+        {
+          "id": 548,
+          "reading": "サイズ",
+          "kanji": "サイズ",
+          "meaningEnglish": "size",
+          "meaningVietnamese": "kích cỡ"
+        },
+        {
+          "id": 549,
+          "reading": "バッグ",
+          "kanji": "バッグ",
+          "meaningEnglish": "bag",
+          "meaningVietnamese": "túi xách"
+        },
+        {
+          "id": 550,
+          "reading": "ケース",
+          "kanji": "ケース",
+          "meaningEnglish": "case",
+          "meaningVietnamese": "trường hợp/hộp"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 07",
+      "words": [
+        {
+          "id": 551,
+          "reading": "かんたんな",
+          "kanji": "簡単な",
+          "meaningEnglish": "easy",
+          "meaningVietnamese": "đơn giản"
+        },
+        {
+          "id": 552,
+          "reading": "ふくざつな",
+          "kanji": "複雑な",
+          "meaningEnglish": "complex",
+          "meaningVietnamese": "phức tạp"
+        },
+        {
+          "id": 553,
+          "reading": "しずかな",
+          "kanji": "静かな",
+          "meaningEnglish": "quiet",
+          "meaningVietnamese": "yên tĩnh"
+        },
+        {
+          "id": 554,
+          "reading": "にぎやかな",
+          "kanji": "賑やかな",
+          "meaningEnglish": "busy, lively",
+          "meaningVietnamese": "náo nhiệt"
+        },
+        {
+          "id": 555,
+          "reading": "しんせつな",
+          "kanji": "親切な",
+          "meaningEnglish": "kind",
+          "meaningVietnamese": "tử tế"
+        },
+        {
+          "id": 556,
+          "reading": "ふしんせつな",
+          "kanji": "不親切な",
+          "meaningEnglish": "unkind",
+          "meaningVietnamese": "không tử tế"
+        },
+        {
+          "id": 557,
+          "reading": "べんりな",
+          "kanji": "便利な",
+          "meaningEnglish": "convenient",
+          "meaningVietnamese": "tiện lợi"
+        },
+        {
+          "id": 558,
+          "reading": "ふべんな",
+          "kanji": "不便な",
+          "meaningEnglish": "inconvenient",
+          "meaningVietnamese": "bất tiện"
+        },
+        {
+          "id": 559,
+          "reading": "ねっしんな",
+          "kanji": "熱心な",
+          "meaningEnglish": "enthusiastic",
+          "meaningVietnamese": "nhiệt tình"
+        },
+        {
+          "id": 560,
+          "reading": "ふまんな",
+          "kanji": "不満な",
+          "meaningEnglish": "dissatisfied",
+          "meaningVietnamese": "bất mãn"
+        },
+        {
+          "id": 561,
+          "reading": "あんぜんな",
+          "kanji": "安全な",
+          "meaningEnglish": "safe",
+          "meaningVietnamese": "an toàn"
+        },
+        {
+          "id": 562,
+          "reading": "きけんな",
+          "kanji": "危険な",
+          "meaningEnglish": "dangerous",
+          "meaningVietnamese": "nguy hiểm"
+        },
+        {
+          "id": 563,
+          "reading": "ていねいな",
+          "kanji": "丁寧な",
+          "meaningEnglish": "polite",
+          "meaningVietnamese": "lịch sự"
+        },
+        {
+          "id": 564,
+          "reading": "しつれいな",
+          "kanji": "失礼な",
+          "meaningEnglish": "rude",
+          "meaningVietnamese": "thất lễ"
+        },
+        {
+          "id": 565,
+          "reading": "むしあつい",
+          "kanji": "蒸し暑い",
+          "meaningEnglish": "sultry",
+          "meaningVietnamese": "oi bức"
+        },
+        {
+          "id": 566,
+          "reading": "きびしい",
+          "kanji": "厳しい",
+          "meaningEnglish": "strict",
+          "meaningVietnamese": "nghiêm khắc"
+        },
+        {
+          "id": 567,
+          "reading": "はげしい",
+          "kanji": "激しい",
+          "meaningEnglish": "violent",
+          "meaningVietnamese": "dữ dội"
+        },
+        {
+          "id": 568,
+          "reading": "ちかい",
+          "kanji": "近い",
+          "meaningEnglish": "near",
+          "meaningVietnamese": "gần"
+        },
+        {
+          "id": 569,
+          "reading": "とおい",
+          "kanji": "遠い",
+          "meaningEnglish": "far",
+          "meaningVietnamese": "xa"
+        },
+        {
+          "id": 570,
+          "reading": "はやい",
+          "kanji": "早い",
+          "meaningEnglish": "early",
+          "meaningVietnamese": "sớm"
+        },
+        {
+          "id": 571,
+          "reading": "おそい",
+          "kanji": "遅い",
+          "meaningEnglish": "late/slow",
+          "meaningVietnamese": "muộn/chậm"
+        },
+        {
+          "id": 572,
+          "reading": "おおい",
+          "kanji": "多い",
+          "meaningEnglish": "many",
+          "meaningVietnamese": "nhiều"
+        },
+        {
+          "id": 573,
+          "reading": "すくない",
+          "kanji": "少ない",
+          "meaningEnglish": "few",
+          "meaningVietnamese": "ít"
+        },
+        {
+          "id": 574,
+          "reading": "あたたかい",
+          "kanji": "温かい",
+          "meaningEnglish": "warm",
+          "meaningVietnamese": "ấm áp"
+        },
+        {
+          "id": 575,
+          "reading": "すずしい",
+          "kanji": "涼しい",
+          "meaningEnglish": "cool",
+          "meaningVietnamese": "mát mẻ"
+        },
+        {
+          "id": 576,
+          "reading": "あつい",
+          "kanji": "甘い",
+          "meaningEnglish": "sweet",
+          "meaningVietnamese": "ngọt"
+        },
+        {
+          "id": 577,
+          "reading": "からい",
+          "kanji": "辛い",
+          "meaningEnglish": "spicy",
+          "meaningVietnamese": "cay"
+        },
+        {
+          "id": 578,
+          "reading": "にがい",
+          "kanji": "苦い",
+          "meaningEnglish": "bitter",
+          "meaningVietnamese": "đắng"
+        },
+        {
+          "id": 579,
+          "reading": "しおからい",
+          "kanji": "塩辛い",
+          "meaningEnglish": "salty",
+          "meaningVietnamese": "mặn"
+        },
+        {
+          "id": 580,
+          "reading": "すっぱい",
+          "kanji": "酸っぱい",
+          "meaningEnglish": "sour",
+          "meaningVietnamese": "chua"
+        },
+        {
+          "id": 581,
+          "reading": "こい",
+          "kanji": "濃い",
+          "meaningEnglish": "concentrated, dark",
+          "meaningVietnamese": "đậm/đặc"
+        },
+        {
+          "id": 582,
+          "reading": "うすい",
+          "kanji": "薄い",
+          "meaningEnglish": "thin, pale",
+          "meaningVietnamese": "mỏng/nhạt"
+        },
+        {
+          "id": 583,
+          "reading": "おもい",
+          "kanji": "重い",
+          "meaningEnglish": "heavy",
+          "meaningVietnamese": "nặng"
+        },
+        {
+          "id": 584,
+          "reading": "かるい",
+          "kanji": "軽い",
+          "meaningEnglish": "light",
+          "meaningVietnamese": "nhẹ"
+        },
+        {
+          "id": 585,
+          "reading": "ひろい",
+          "kanji": "広い",
+          "meaningEnglish": "wide",
+          "meaningVietnamese": "rộng"
+        },
+        {
+          "id": 586,
+          "reading": "せまい",
+          "kanji": "狭い",
+          "meaningEnglish": "narrow",
+          "meaningVietnamese": "hẹp"
+        },
+        {
+          "id": 587,
+          "reading": "あかるい",
+          "kanji": "明るい",
+          "meaningEnglish": "bright, cheerful",
+          "meaningVietnamese": "sáng/tươi sáng"
+        },
+        {
+          "id": 588,
+          "reading": "くらい",
+          "kanji": "暗い",
+          "meaningEnglish": "dark, gloomy",
+          "meaningVietnamese": "tối/u ám"
+        },
+        {
+          "id": 589,
+          "reading": "ふとい",
+          "kanji": "太い",
+          "meaningEnglish": "thick",
+          "meaningVietnamese": "béo/dày"
+        },
+        {
+          "id": 590,
+          "reading": "ほそい",
+          "kanji": "細い",
+          "meaningEnglish": "thin",
+          "meaningVietnamese": "gầy/mảnh"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 08",
+      "words": [
+        {
+          "id": 591,
+          "reading": "はっきり",
+          "kanji": "はっきり",
+          "meaningEnglish": "clearly",
+          "meaningVietnamese": "rõ ràng"
+        },
+        {
+          "id": 592,
+          "reading": "しっかり",
+          "kanji": "しっかり",
+          "meaningEnglish": "firmly",
+          "meaningVietnamese": "chắc chắn"
+        },
+        {
+          "id": 593,
+          "reading": "うっかり",
+          "kanji": "うっかり",
+          "meaningEnglish": "carelessly",
+          "meaningVietnamese": "lơ đễnh"
+        },
+        {
+          "id": 594,
+          "reading": "がっかり",
+          "kanji": "がっかりスル",
+          "meaningEnglish": "disappointed",
+          "meaningVietnamese": "thất vọng"
+        },
+        {
+          "id": 595,
+          "reading": "ぴったり",
+          "kanji": "ぴったり",
+          "meaningEnglish": "perfectly",
+          "meaningVietnamese": "vừa khít"
+        },
+        {
+          "id": 596,
+          "reading": "そっくり",
+          "kanji": "そっくり",
+          "meaningEnglish": "looking exactly like",
+          "meaningVietnamese": "giống hệt"
+        },
+        {
+          "id": 597,
+          "reading": "ゆっくり",
+          "kanji": "ゆっくり",
+          "meaningEnglish": "slowly",
+          "meaningVietnamese": "thong thả"
+        },
+        {
+          "id": 598,
+          "reading": "じっくり",
+          "kanji": "じっくり",
+          "meaningEnglish": "carefully",
+          "meaningVietnamese": "kỹ càng"
+        },
+        {
+          "id": 599,
+          "reading": "さっぱり",
+          "kanji": "さっぱり",
+          "meaningEnglish": "refreshed, not at all",
+          "meaningVietnamese": "sảng khoái/hoàn toàn không"
+        },
+        {
+          "id": 600,
+          "reading": "ぐっすり",
+          "kanji": "ぐっすり",
+          "meaningEnglish": "soundly (sleep)",
+          "meaningVietnamese": "ngủ say"
+        },
+        {
+          "id": 601,
+          "reading": "こっそり",
+          "kanji": "こっそり",
+          "meaningEnglish": "stealthily",
+          "meaningVietnamese": "lén lút"
+        },
+        {
+          "id": 602,
+          "reading": "めっきり",
+          "kanji": "めっきり",
+          "meaningEnglish": "remarkably",
+          "meaningVietnamese": "đáng kể/rõ rệt"
+        },
+        {
+          "id": 603,
+          "reading": "たっぷり",
+          "kanji": "たっぷり",
+          "meaningEnglish": "plentifully",
+          "meaningVietnamese": "đầy tràn"
+        },
+        {
+          "id": 604,
+          "reading": "ぎっしり",
+          "kanji": "ぎっしり",
+          "meaningEnglish": "tightly packed",
+          "meaningVietnamese": "chật ních"
+        },
+        {
+          "id": 605,
+          "reading": "ずらり",
+          "kanji": "ずらり",
+          "meaningEnglish": "in a row",
+          "meaningVietnamese": "hàng loạt"
+        },
+        {
+          "id": 606,
+          "reading": "うんざり",
+          "kanji": "うんざりスル",
+          "meaningEnglish": "tediously",
+          "meaningVietnamese": "chán ngấy"
+        },
+        {
+          "id": 607,
+          "reading": "すっきり",
+          "kanji": "すっきり",
+          "meaningEnglish": "refreshed",
+          "meaningVietnamese": "khoan khoái"
+        },
+        {
+          "id": 608,
+          "reading": "ばったり",
+          "kanji": "ばったり",
+          "meaningEnglish": "suddenly",
+          "meaningVietnamese": "đột nhiên (gặp)"
+        },
+        {
+          "id": 609,
+          "reading": "びっしょり",
+          "kanji": "びっしょり",
+          "meaningEnglish": "soaked",
+          "meaningVietnamese": "ướt sũng"
+        },
+        {
+          "id": 610,
+          "reading": "まず",
+          "kanji": "まず",
+          "meaningEnglish": "firstly",
+          "meaningVietnamese": "trước tiên"
+        },
+        {
+          "id": 611,
+          "reading": "つぎに",
+          "kanji": "次に",
+          "meaningEnglish": "next",
+          "meaningVietnamese": "tiếp theo"
+        },
+        {
+          "id": 612,
+          "reading": "さいごに",
+          "kanji": "最後に",
+          "meaningEnglish": "finally",
+          "meaningVietnamese": "cuối cùng"
+        },
+        {
+          "id": 613,
+          "reading": "ついに",
+          "kanji": "遂に",
+          "meaningEnglish": "at last",
+          "meaningVietnamese": "rốt cuộc"
+        },
+        {
+          "id": 614,
+          "reading": "とうとう",
+          "kanji": "とうとう",
+          "meaningEnglish": "finally",
+          "meaningVietnamese": "sau cùng"
+        },
+        {
+          "id": 615,
+          "reading": "ようやく",
+          "kanji": "ようやく",
+          "meaningEnglish": "eventually",
+          "meaningVietnamese": "cuối cùng thì cũng"
+        },
+        {
+          "id": 616,
+          "reading": "けっきょく",
+          "kanji": "結局",
+          "meaningEnglish": "after all",
+          "meaningVietnamese": "kết cục"
+        },
+        {
+          "id": 617,
+          "reading": "ぜったい",
+          "kanji": "絶対",
+          "meaningEnglish": "absolutely",
+          "meaningVietnamese": "tuyệt đối"
+        },
+        {
+          "id": 618,
+          "reading": "かならず",
+          "kanji": "必ず",
+          "meaningEnglish": "surely",
+          "meaningVietnamese": "chắc chắn"
+        },
+        {
+          "id": 619,
+          "reading": "ぜひ",
+          "kanji": "是非",
+          "meaningEnglish": "by all means",
+          "meaningVietnamese": "nhất định"
+        },
+        {
+          "id": 620,
+          "reading": "なるべく",
+          "kanji": "なるべく",
+          "meaningEnglish": "as much as possible",
+          "meaningVietnamese": "hết mức có thể"
+        },
+        {
+          "id": 621,
+          "reading": "なるほど",
+          "kanji": "なるほど",
+          "meaningEnglish": "indeed",
+          "meaningVietnamese": "quả nhiên"
+        },
+        {
+          "id": 622,
+          "reading": "たしかに",
+          "kanji": "確かに",
+          "meaningEnglish": "certainly",
+          "meaningVietnamese": "đích thực/chắc chắn là"
+        },
+        {
+          "id": 623,
+          "reading": "おそらく",
+          "kanji": "おそらく",
+          "meaningEnglish": "probably",
+          "meaningVietnamese": "có lẽ"
+        },
+        {
+          "id": 624,
+          "reading": "もしかしたら",
+          "kanji": "もしかしたら",
+          "meaningEnglish": "perchance",
+          "meaningVietnamese": "hoặc là/biết đâu"
+        },
+        {
+          "id": 625,
+          "reading": "ひょっとすると",
+          "kanji": "ひょっとすると",
+          "meaningEnglish": "perhaps",
+          "meaningVietnamese": "có khả năng là"
+        },
+        {
+          "id": 626,
+          "reading": "たぶん",
+          "kanji": "多分",
+          "meaningEnglish": "maybe",
+          "meaningVietnamese": "có lẽ"
+        },
+        {
+          "id": 627,
+          "reading": "もし",
+          "kanji": "もし",
+          "meaningEnglish": "if",
+          "meaningVietnamese": "nếu"
+        },
+        {
+          "id": 628,
+          "reading": "たとえ",
+          "kanji": "たとえ",
+          "meaningEnglish": "even if",
+          "meaningVietnamese": "giả sử"
+        },
+        {
+          "id": 629,
+          "reading": "まんいち",
+          "kanji": "万一",
+          "meaningEnglish": "just in case",
+          "meaningVietnamese": "vạn nhất"
+        },
+        {
+          "id": 630,
+          "reading": "いったい",
+          "kanji": "一体",
+          "meaningEnglish": "what on earth",
+          "meaningVietnamese": "rốt cuộc là"
+        },
+        {
+          "id": 631,
+          "reading": "まさか",
+          "kanji": "まさか",
+          "meaningEnglish": "nonsense!",
+          "meaningVietnamese": "không lẽ nào"
+        },
+        {
+          "id": 632,
+          "reading": "さぞ",
+          "kanji": "さぞ",
+          "meaningEnglish": "surely",
+          "meaningVietnamese": "hẳn là"
+        },
+        {
+          "id": 633,
+          "reading": "あいにく",
+          "kanji": "あいにく",
+          "meaningEnglish": "unfortunately",
+          "meaningVietnamese": "không may"
+        },
+        {
+          "id": 634,
+          "reading": "あえて",
+          "kanji": "あえて",
+          "meaningEnglish": "daringly",
+          "meaningVietnamese": "dám/mạnh dạn"
+        },
+        {
+          "id": 635,
+          "reading": "あくまで",
+          "kanji": "あくまで",
+          "meaningEnglish": "to the end",
+          "meaningVietnamese": "kiên trì đến cùng"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 09",
+      "words": [
+        {
+          "id": 636,
+          "reading": "いけん",
+          "kanji": "意見",
+          "meaningEnglish": "opinion",
+          "meaningVietnamese": "ý kiến"
+        },
+        {
+          "id": 637,
+          "reading": "かんそう",
+          "kanji": "感想",
+          "meaningEnglish": "impression",
+          "meaningVietnamese": "cảm tưởng"
+        },
+        {
+          "id": 638,
+          "reading": "しゅちょう",
+          "kanji": "主張スル",
+          "meaningEnglish": "assertion",
+          "meaningVietnamese": "chủ trương"
+        },
+        {
+          "id": 639,
+          "reading": "はんせい",
+          "kanji": "反省スル",
+          "meaningEnglish": "reflection",
+          "meaningVietnamese": "phản tỉnh/suy nghĩ lại"
+        },
+        {
+          "id": 640,
+          "reading": "きおく",
+          "kanji": "記憶スル",
+          "meaningEnglish": "memory",
+          "meaningVietnamese": "ký ức/nhớ"
+        },
+        {
+          "id": 641,
+          "reading": "ぼうねん",
+          "kanji": "忘年",
+          "meaningEnglish": "forgetting year",
+          "meaningVietnamese": "tất niên"
+        },
+        {
+          "id": 642,
+          "reading": "ゆめ",
+          "kanji": "夢",
+          "meaningEnglish": "dream",
+          "meaningVietnamese": "giấc mơ"
+        },
+        {
+          "id": 643,
+          "reading": "もくてき",
+          "kanji": "目的",
+          "meaningEnglish": "purpose",
+          "meaningVietnamese": "mục đích"
+        },
+        {
+          "id": 644,
+          "reading": "もくひょう",
+          "kanji": "目標",
+          "meaningEnglish": "target",
+          "meaningVietnamese": "mục tiêu"
+        },
+        {
+          "id": 645,
+          "reading": "けっか",
+          "kanji": "結果",
+          "meaningEnglish": "result",
+          "meaningVietnamese": "kết quả"
+        },
+        {
+          "id": 646,
+          "reading": "せいか",
+          "kanji": "成果",
+          "meaningEnglish": "outcome",
+          "meaningVietnamese": "thành quả"
+        },
+        {
+          "id": 647,
+          "reading": "ほうしん",
+          "kanji": "方針",
+          "meaningEnglish": "policy",
+          "meaningVietnamese": "phương châm"
+        },
+        {
+          "id": 648,
+          "reading": "ほうほう",
+          "kanji": "方法",
+          "meaningEnglish": "method",
+          "meaningVietnamese": "phương pháp"
+        },
+        {
+          "id": 649,
+          "reading": "しゅだん",
+          "kanji": "手段",
+          "meaningEnglish": "means",
+          "meaningVietnamese": "thủ đoạn/cách thức"
+        },
+        {
+          "id": 650,
+          "reading": "どくりつ",
+          "kanji": "独立スル",
+          "meaningEnglish": "independence",
+          "meaningVietnamese": "độc lập"
+        },
+        {
+          "id": 651,
+          "reading": "じゆう",
+          "kanji": "自由",
+          "meaningEnglish": "freedom",
+          "meaningVietnamese": "tự do"
+        },
+        {
+          "id": 652,
+          "reading": "きそく",
+          "kanji": "規則",
+          "meaningEnglish": "rule",
+          "meaningVietnamese": "quy tắc"
+        },
+        {
+          "id": 653,
+          "reading": "ほうりつ",
+          "kanji": "法律",
+          "meaningEnglish": "law",
+          "meaningVietnamese": "pháp luật"
+        },
+        {
+          "id": 654,
+          "reading": "けんり",
+          "kanji": "権利",
+          "meaningEnglish": "right",
+          "meaningVietnamese": "quyền lợi"
+        },
+        {
+          "id": 655,
+          "reading": "ぎむ",
+          "kanji": "義務",
+          "meaningEnglish": "duty",
+          "meaningVietnamese": "nghĩa vụ"
+        },
+        {
+          "id": 656,
+          "reading": "せきにん",
+          "kanji": "責任",
+          "meaningEnglish": "responsibility",
+          "meaningVietnamese": "trách nhiệm"
+        },
+        {
+          "id": 657,
+          "reading": "ばつ",
+          "kanji": "罰",
+          "meaningEnglish": "punishment",
+          "meaningVietnamese": "hình phạt"
+        },
+        {
+          "id": 658,
+          "reading": "しょう",
+          "kanji": "賞",
+          "meaningEnglish": "prize",
+          "meaningVietnamese": "giải thưởng"
+        },
+        {
+          "id": 659,
+          "reading": "きょうそう",
+          "kanji": "競争スル",
+          "meaningEnglish": "competition",
+          "meaningVietnamese": "cạnh tranh"
+        },
+        {
+          "id": 660,
+          "reading": "きょうりょく",
+          "kanji": "協力スル",
+          "meaningEnglish": "cooperation",
+          "meaningVietnamese": "hợp tác"
+        },
+        {
+          "id": 661,
+          "reading": "えんじょ",
+          "kanji": "援助スル",
+          "meaningEnglish": "aid",
+          "meaningVietnamese": "viện trợ"
+        },
+        {
+          "id": 662,
+          "reading": "おうえん",
+          "kanji": "応援スル",
+          "meaningEnglish": "cheer",
+          "meaningVietnamese": "cổ vũ"
+        },
+        {
+          "id": 663,
+          "reading": "ふきゅう",
+          "kanji": "普及スル",
+          "meaningEnglish": "diffusion",
+          "meaningVietnamese": "phổ biến"
+        },
+        {
+          "id": 664,
+          "reading": "せいげん",
+          "kanji": "制限スル",
+          "meaningEnglish": "restriction",
+          "meaningVietnamese": "hạn chế"
+        },
+        {
+          "id": 665,
+          "reading": "きんし",
+          "kanji": "禁止スル",
+          "meaningEnglish": "prohibition",
+          "meaningVietnamese": "cấm"
+        },
+        {
+          "id": 666,
+          "reading": "きょか",
+          "kanji": "許可スル",
+          "meaningEnglish": "permission",
+          "meaningVietnamese": "cho phép"
+        },
+        {
+          "id": 667,
+          "reading": "ゆるす",
+          "kanji": "許す",
+          "meaningEnglish": "pardon",
+          "meaningVietnamese": "tha thứ"
+        },
+        {
+          "id": 668,
+          "reading": "はんぱつ",
+          "kanji": "反発スル",
+          "meaningEnglish": "repulsion",
+          "meaningVietnamese": "phản kháng"
+        },
+        {
+          "id": 669,
+          "reading": "こうぎ",
+          "kanji": "抗議スル",
+          "meaningEnglish": "protest",
+          "meaningVietnamese": "kháng nghị"
+        },
+        {
+          "id": 670,
+          "reading": "さんせい",
+          "kanji": "賛成スル",
+          "meaningEnglish": "approval",
+          "meaningVietnamese": "tán thành"
+        },
+        {
+          "id": 671,
+          "reading": "はんたい",
+          "kanji": "反対スル",
+          "meaningEnglish": "opposition",
+          "meaningVietnamese": "phản đối"
+        },
+        {
+          "id": 672,
+          "reading": "きょうかい",
+          "kanji": "境界",
+          "meaningEnglish": "boundary",
+          "meaningVietnamese": "ranh giới"
+        },
+        {
+          "id": 673,
+          "reading": "くぶん",
+          "kanji": "区分スル",
+          "meaningEnglish": "division",
+          "meaningVietnamese": "phân chia"
+        },
+        {
+          "id": 674,
+          "reading": "ぶんるい",
+          "kanji": "分類スル",
+          "meaningEnglish": "classification",
+          "meaningVietnamese": "phân loại"
+        },
+        {
+          "id": 675,
+          "reading": "はんい",
+          "kanji": "範囲",
+          "meaningEnglish": "range",
+          "meaningVietnamese": "phạm vi"
+        },
+        {
+          "id": 676,
+          "reading": "ないよう",
+          "kanji": "内容",
+          "meaningEnglish": "content",
+          "meaningVietnamese": "nội dung"
+        },
+        {
+          "id": 677,
+          "reading": "ていど",
+          "kanji": "程度",
+          "meaningEnglish": "degree",
+          "meaningVietnamese": "mức độ"
+        },
+        {
+          "id": 678,
+          "reading": "じょうたい",
+          "kanji": "状態",
+          "meaningEnglish": "condition",
+          "meaningVietnamese": "trạng thái"
+        },
+        {
+          "id": 679,
+          "reading": "ばめん",
+          "kanji": "場面",
+          "meaningEnglish": "scene",
+          "meaningVietnamese": "bối cảnh"
+        },
+        {
+          "id": 680,
+          "reading": "きかい",
+          "kanji": "機会",
+          "meaningEnglish": "opportunity",
+          "meaningVietnamese": "cơ hội"
+        },
+        {
+          "id": 681,
+          "reading": "きかん",
+          "kanji": "期間",
+          "meaningEnglish": "period",
+          "meaningVietnamese": "khoảng thời gian"
+        },
+        {
+          "id": 682,
+          "reading": "じき",
+          "kanji": "時期",
+          "meaningEnglish": "time",
+          "meaningVietnamese": "thời kỳ"
+        },
+        {
+          "id": 683,
+          "reading": "げんげつ",
+          "kanji": "年月",
+          "meaningEnglish": "years and months",
+          "meaningVietnamese": "tháng năm"
+        },
+        {
+          "id": 684,
+          "reading": "にちじ",
+          "kanji": "日時",
+          "meaningEnglish": "date and time",
+          "meaningVietnamese": "ngày giờ"
+        },
+        {
+          "id": 685,
+          "reading": "にってい",
+          "kanji": "日程",
+          "meaningEnglish": "schedule",
+          "meaningVietnamese": "lịch trình"
+        },
+        {
+          "id": 686,
+          "reading": "ぎょうじ",
+          "kanji": "行事",
+          "meaningEnglish": "event",
+          "meaningVietnamese": "sự kiện"
+        },
+        {
+          "id": 687,
+          "reading": "けいかく",
+          "kanji": "計画スル",
+          "meaningEnglish": "project",
+          "meaningVietnamese": "kế hoạch"
+        },
+        {
+          "id": 688,
+          "reading": "よてい",
+          "kanji": "予定スル",
+          "meaningEnglish": "plan",
+          "meaningVietnamese": "dự định"
+        },
+        {
+          "id": 689,
+          "reading": "かてい",
+          "kanji": "家庭",
+          "meaningEnglish": "home",
+          "meaningVietnamese": "gia đình"
+        },
+        {
+          "id": 690,
+          "reading": "かじ",
+          "kanji": "家事",
+          "meaningEnglish": "housework",
+          "meaningVietnamese": "việc nhà"
+        },
+        {
+          "id": 691,
+          "reading": "いくじ",
+          "kanji": "育児スル",
+          "meaningEnglish": "childcare",
+          "meaningVietnamese": "nuôi dạy con"
+        },
+        {
+          "id": 692,
+          "reading": "しゅっしん",
+          "kanji": "出身",
+          "meaningEnglish": "hometown",
+          "meaningVietnamese": "xuất thân"
+        },
+        {
+          "id": 693,
+          "reading": "けっこん",
+          "kanji": "結婚スル",
+          "meaningEnglish": "marriage",
+          "meaningVietnamese": "kết hôn"
+        },
+        {
+          "id": 694,
+          "reading": "りこん",
+          "kanji": "離婚スル",
+          "meaningEnglish": "divorce",
+          "meaningVietnamese": "ly hôn"
+        },
+        {
+          "id": 695,
+          "reading": "どくしん",
+          "kanji": "独身",
+          "meaningEnglish": "single",
+          "meaningVietnamese": "độc thân"
+        },
+        {
+          "id": 696,
+          "reading": "せいかつ",
+          "kanji": "生活スル",
+          "meaningEnglish": "living",
+          "meaningVietnamese": "sinh hoạt"
+        },
+        {
+          "id": 697,
+          "reading": "ひっこし",
+          "kanji": "引越しスル",
+          "meaningEnglish": "moving",
+          "meaningVietnamese": "chuyển nhà"
+        },
+        {
+          "id": 698,
+          "reading": "きんじょ",
+          "kanji": "近所",
+          "meaningEnglish": "neighborhood",
+          "meaningVietnamese": "hàng xóm"
+        },
+        {
+          "id": 699,
+          "reading": "しゅうい",
+          "kanji": "周囲",
+          "meaningEnglish": "surroundings",
+          "meaningVietnamese": "xung quanh"
+        },
+        {
+          "id": 700,
+          "reading": "ちいき",
+          "kanji": "地域",
+          "meaningEnglish": "region",
+          "meaningVietnamese": "khu vực"
+        },
+        {
+          "id": 701,
+          "reading": "ちほう",
+          "kanji": "地方",
+          "meaningEnglish": "locality",
+          "meaningVietnamese": "địa phương"
+        },
+        {
+          "id": 702,
+          "reading": "しゃかい",
+          "kanji": "社会",
+          "meaningEnglish": "society",
+          "meaningVietnamese": "xã hội"
+        },
+        {
+          "id": 703,
+          "reading": "こうきょう",
+          "kanji": "公共",
+          "meaningEnglish": "public",
+          "meaningVietnamese": "công cộng"
+        },
+        {
+          "id": 704,
+          "reading": "せいじ",
+          "kanji": "政治",
+          "meaningEnglish": "politics",
+          "meaningVietnamese": "chính trị"
+        },
+        {
+          "id": 705,
+          "reading": "けいざい",
+          "kanji": "経済",
+          "meaningEnglish": "economy",
+          "meaningVietnamese": "kinh tế"
+        },
+        {
+          "id": 706,
+          "reading": "ぶんか",
+          "kanji": "文化",
+          "meaningEnglish": "culture",
+          "meaningVietnamese": "văn hóa"
+        },
+        {
+          "id": 707,
+          "reading": "ぶんめい",
+          "kanji": "文明",
+          "meaningEnglish": "civilization",
+          "meaningVietnamese": "văn minh"
+        },
+        {
+          "id": 708,
+          "reading": "しゅうきょう",
+          "kanji": "宗教",
+          "meaningEnglish": "religion",
+          "meaningVietnamese": "tôn giáo"
+        },
+        {
+          "id": 709,
+          "reading": "てつがく",
+          "kanji": "哲学",
+          "meaningEnglish": "philosophy",
+          "meaningVietnamese": "triết học"
+        },
+        {
+          "id": 710,
+          "reading": "せんそう",
+          "kanji": "戦争スル",
+          "meaningEnglish": "war",
+          "meaningVietnamese": "chiến tranh"
+        },
+        {
+          "id": 711,
+          "reading": "へいわ",
+          "kanji": "平和",
+          "meaningEnglish": "peace",
+          "meaningVietnamese": "hòa bình"
+        },
+        {
+          "id": 712,
+          "reading": "はってん",
+          "kanji": "発展スル",
+          "meaningEnglish": "progress",
+          "meaningVietnamese": "phát triển"
+        },
+        {
+          "id": 713,
+          "reading": "しんぽ",
+          "kanji": "進歩スル",
+          "meaningEnglish": "advance",
+          "meaningVietnamese": "tiến bộ"
+        },
+        {
+          "id": 714,
+          "reading": "へんか",
+          "kanji": "変化スル",
+          "meaningEnglish": "variation",
+          "meaningVietnamese": "biến hóa"
+        },
+        {
+          "id": 715,
+          "reading": "きんだい",
+          "kanji": "近代",
+          "meaningEnglish": "modern age",
+          "meaningVietnamese": "cận đại"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 10",
+      "words": [
+        {
+          "id": 716,
+          "reading": "たてる",
+          "kanji": "建てる",
+          "meaningEnglish": "build",
+          "meaningVietnamese": "xây dựng"
+        },
+        {
+          "id": 717,
+          "reading": "たてなおす",
+          "kanji": "建て直す",
+          "meaningEnglish": "rebuild",
+          "meaningVietnamese": "xây dựng lại"
+        },
+        {
+          "id": 718,
+          "reading": "ぞうしん",
+          "kanji": "増進スル",
+          "meaningEnglish": "promotion",
+          "meaningVietnamese": "tăng cường"
+        },
+        {
+          "id": 719,
+          "reading": "けいかく",
+          "kanji": "計画スル",
+          "meaningEnglish": "planning",
+          "meaningVietnamese": "lên kế hoạch"
+        },
+        {
+          "id": 720,
+          "reading": "じっし",
+          "kanji": "実施スル",
+          "meaningEnglish": "enforcement",
+          "meaningVietnamese": "thực thi"
+        },
+        {
+          "id": 721,
+          "reading": "かんり",
+          "kanji": "管理スル",
+          "meaningEnglish": "supervision",
+          "meaningVietnamese": "quản lý/giám sát"
+        },
+        {
+          "id": 722,
+          "reading": "せいぞう",
+          "kanji": "製造スル",
+          "meaningEnglish": "manufacture",
+          "meaningVietnamese": "chế tạo"
+        },
+        {
+          "id": 723,
+          "reading": "せいさく",
+          "kanji": "製作スル",
+          "meaningEnglish": "production",
+          "meaningVietnamese": "sản xuất"
+        },
+        {
+          "id": 724,
+          "reading": "けんせつ",
+          "kanji": "建設スル",
+          "meaningEnglish": "construction",
+          "meaningVietnamese": "kiến thiết/xây dựng"
+        },
+        {
+          "id": 725,
+          "reading": "かいしゅん",
+          "kanji": "回収スル",
+          "meaningEnglish": "collection",
+          "meaningVietnamese": "thu hồi"
+        },
+        {
+          "id": 726,
+          "reading": "しゅうり",
+          "kanji": "修理スル",
+          "meaningEnglish": "mending",
+          "meaningVietnamese": "sửa chữa"
+        },
+        {
+          "id": 727,
+          "reading": "かんせい",
+          "kanji": "完成スル",
+          "meaningEnglish": "completion",
+          "meaningVietnamese": "hoàn thành"
+        },
+        {
+          "id": 728,
+          "reading": "じょうたつ",
+          "kanji": "上達スル",
+          "meaningEnglish": "mastery",
+          "meaningVietnamese": "tiến bộ"
+        },
+        {
+          "id": 729,
+          "reading": "こうじょう",
+          "kanji": "向上スル",
+          "meaningEnglish": "rise",
+          "meaningVietnamese": "nâng cao"
+        },
+        {
+          "id": 730,
+          "reading": "しんぽ",
+          "kanji": "進歩スル",
+          "meaningEnglish": "evolution",
+          "meaningVietnamese": "tiến bộ"
+        },
+        {
+          "id": 731,
+          "reading": "へんか",
+          "kanji": "変化スル",
+          "meaningEnglish": "transformation",
+          "meaningVietnamese": "biến hóa"
+        },
+        {
+          "id": 732,
+          "reading": "いどう",
+          "kanji": "移動スル",
+          "meaningEnglish": "migration",
+          "meaningVietnamese": "di động"
+        },
+        {
+          "id": 733,
+          "reading": "いこう",
+          "kanji": "移行スル",
+          "meaningEnglish": "switching",
+          "meaningVietnamese": "chuyển sang"
+        },
+        {
+          "id": 734,
+          "reading": "かくだい",
+          "kanji": "拡大スル",
+          "meaningEnglish": "magnification",
+          "meaningVietnamese": "phóng đại"
+        },
+        {
+          "id": 735,
+          "reading": "しゅくしょう",
+          "kanji": "縮小スル",
+          "meaningEnglish": "reduction",
+          "meaningVietnamese": "thu nhỏ"
+        },
+        {
+          "id": 736,
+          "reading": "へんこう",
+          "kanji": "変更スル",
+          "meaningEnglish": "alteration",
+          "meaningVietnamese": "thay đổi"
+        },
+        {
+          "id": 737,
+          "reading": "しゅうりょう",
+          "kanji": "終了スル",
+          "meaningEnglish": "termination",
+          "meaningVietnamese": "chấm dứt"
+        },
+        {
+          "id": 738,
+          "reading": "かいし",
+          "kanji": "開始スル",
+          "meaningEnglish": "commencement",
+          "meaningVietnamese": "bắt đầu"
+        },
+        {
+          "id": 739,
+          "reading": "さいかい",
+          "kanji": "再開スル",
+          "meaningEnglish": "resumption",
+          "meaningVietnamese": "tái khởi động"
+        },
+        {
+          "id": 740,
+          "reading": "ていし",
+          "kanji": "停止スル",
+          "meaningEnglish": "suspension",
+          "meaningVietnamese": "đình chỉ"
+        },
+        {
+          "id": 741,
+          "reading": "ちゅうし",
+          "kanji": "中止スル",
+          "meaningEnglish": "cancellation",
+          "meaningVietnamese": "hủy bỏ"
+        },
+        {
+          "id": 742,
+          "reading": "じっこう",
+          "kanji": "実行スル",
+          "meaningEnglish": "execution",
+          "meaningVietnamese": "thực hành"
+        },
+        {
+          "id": 743,
+          "reading": "はっき",
+          "kanji": "発揮スル",
+          "meaningEnglish": "demonstration",
+          "meaningVietnamese": "phát huy"
+        },
+        {
+          "id": 744,
+          "reading": "けいぞく",
+          "kanji": "継続スル",
+          "meaningEnglish": "persistence",
+          "meaningVietnamese": "tiếp tục"
+        },
+        {
+          "id": 745,
+          "reading": "きろく",
+          "kanji": "記録スル",
+          "meaningEnglish": "record",
+          "meaningVietnamese": "kỷ lục/ghi chép"
+        },
+        {
+          "id": 746,
+          "reading": "せいかつ",
+          "kanji": "生活スル",
+          "meaningEnglish": "lifestyle",
+          "meaningVietnamese": "đời sống"
+        },
+        {
+          "id": 747,
+          "reading": "きりかえる",
+          "kanji": "切り替える",
+          "meaningEnglish": "switch",
+          "meaningVietnamese": "thay thế/đổi mới"
+        },
+        {
+          "id": 748,
+          "reading": "くみたてる",
+          "kanji": "組み立てる",
+          "meaningEnglish": "assemble",
+          "meaningVietnamese": "lắp ráp"
+        },
+        {
+          "id": 749,
+          "reading": "ひきうける",
+          "kanji": "引き受ける",
+          "meaningEnglish": "undertake",
+          "meaningVietnamese": "đảm nhận"
+        },
+        {
+          "id": 750,
+          "reading": "ひきだす",
+          "kanji": "引き出す",
+          "meaningEnglish": "extract",
+          "meaningVietnamese": "rút ra"
+        },
+        {
+          "id": 751,
+          "reading": "ひきとめる",
+          "kanji": "引き止める",
+          "meaningEnglish": "detain",
+          "meaningVietnamese": "ngăn cản"
+        },
+        {
+          "id": 752,
+          "reading": "ひきかえす",
+          "kanji": "引き返す",
+          "meaningEnglish": "turn back",
+          "meaningVietnamese": "quay lại"
+        },
+        {
+          "id": 753,
+          "reading": "うけとる",
+          "kanji": "受け取る",
+          "meaningEnglish": "receive",
+          "meaningVietnamese": "tiếp nhận"
+        },
+        {
+          "id": 754,
+          "reading": "うけもつ",
+          "kanji": "受け持つ",
+          "meaningEnglish": "be in charge",
+          "meaningVietnamese": "phụ trách"
+        },
+        {
+          "id": 755,
+          "reading": "うちあわせる",
+          "kanji": "打ち合わせる",
+          "meaningEnglish": "arrange",
+          "meaningVietnamese": "sắp xếp"
+        },
+        {
+          "id": 756,
+          "reading": "うちけす",
+          "kanji": "打ち消す",
+          "meaningEnglish": "deny",
+          "meaningVietnamese": "bác bỏ"
+        },
+        {
+          "id": 757,
+          "reading": "うりきれる",
+          "kanji": "売り切れる",
+          "meaningEnglish": "sold out",
+          "meaningVietnamese": "bán hết"
+        },
+        {
+          "id": 758,
+          "reading": "おいつく",
+          "kanji": "追いつく",
+          "meaningEnglish": "catch up",
+          "meaningVietnamese": "đuổi kịp"
+        },
+        {
+          "id": 759,
+          "reading": "おいこす",
+          "kanji": "追い越す",
+          "meaningEnglish": "overtake",
+          "meaningVietnamese": "vượt qua"
+        },
+        {
+          "id": 760,
+          "reading": "おもいこむ",
+          "kanji": "思い込む",
+          "meaningEnglish": "be under the impression",
+          "meaningVietnamese": "nghĩ rằng"
+        },
+        {
+          "id": 761,
+          "reading": "おもいつく",
+          "kanji": "思いつく",
+          "meaningEnglish": "think of",
+          "meaningVietnamese": "nghĩ ra"
+        },
+        {
+          "id": 762,
+          "reading": "かきなおす",
+          "kanji": "書き直す",
+          "meaningEnglish": "rewrite",
+          "meaningVietnamese": "viết lại"
+        },
+        {
+          "id": 763,
+          "reading": "かよいなれる",
+          "kanji": "通い慣れる",
+          "meaningEnglish": "get used to commuting",
+          "meaningVietnamese": "quen đường"
+        },
+        {
+          "id": 764,
+          "reading": "きりだす",
+          "kanji": "切り出す",
+          "meaningEnglish": "begin to talk",
+          "meaningVietnamese": "bắt đầu nói"
+        },
+        {
+          "id": 765,
+          "reading": "くみたてる",
+          "kanji": "組み立てる",
+          "meaningEnglish": "build up",
+          "meaningVietnamese": "xây dựng lên"
+        },
+        {
+          "id": 766,
+          "reading": "さかのぼる",
+          "kanji": "遡る",
+          "meaningEnglish": "go upstream",
+          "meaningVietnamese": "đi ngược dòng"
+        },
+        {
+          "id": 767,
+          "reading": "さしだす",
+          "kanji": "差し出す",
+          "meaningEnglish": "present",
+          "meaningVietnamese": "đưa ra"
+        },
+        {
+          "id": 768,
+          "reading": "さしつかえる",
+          "kanji": "差し支える",
+          "meaningEnglish": "interfere",
+          "meaningVietnamese": "gây cản trở"
+        },
+        {
+          "id": 769,
+          "reading": "たちどまる",
+          "kanji": "立ち止まる",
+          "meaningEnglish": "stop",
+          "meaningVietnamese": "dừng lại"
+        },
+        {
+          "id": 770,
+          "reading": "たちよる",
+          "kanji": "立ち寄る",
+          "meaningEnglish": "drop in",
+          "meaningVietnamese": "ghé qua"
+        },
+        {
+          "id": 771,
+          "reading": "つかいこなす",
+          "kanji": "使いこなす",
+          "meaningEnglish": "master",
+          "meaningVietnamese": "sử dụng thành thạo"
+        },
+        {
+          "id": 772,
+          "reading": "つきあたる",
+          "kanji": "突き当たる",
+          "meaningEnglish": "collide",
+          "meaningVietnamese": "đâm vào"
+        },
+        {
+          "id": 773,
+          "reading": "つれだす",
+          "kanji": "連れ出す",
+          "meaningEnglish": "take out",
+          "meaningVietnamese": "dẫn ra"
+        },
+        {
+          "id": 774,
+          "reading": "でむかえる",
+          "kanji": "出迎える",
+          "meaningEnglish": "meet",
+          "meaningVietnamese": "đón tiếp"
+        },
+        {
+          "id": 775,
+          "reading": "とりあげる",
+          "kanji": "取り上げる",
+          "meaningEnglish": "pick up",
+          "meaningVietnamese": "cầm lên"
+        },
+        {
+          "id": 776,
+          "reading": "とりかえる",
+          "kanji": "取り替える",
+          "meaningEnglish": "exchange",
+          "meaningVietnamese": "thay đổi"
+        },
+        {
+          "id": 777,
+          "reading": "とりけす",
+          "kanji": "取り消す",
+          "meaningEnglish": "cancel",
+          "meaningVietnamese": "hủy bỏ"
+        },
+        {
+          "id": 778,
+          "reading": "とりだす",
+          "kanji": "取り出す",
+          "meaningEnglish": "take out",
+          "meaningVietnamese": "lấy ra"
+        },
+        {
+          "id": 779,
+          "reading": "とりよせる",
+          "kanji": "取り寄せる",
+          "meaningEnglish": "order",
+          "meaningVietnamese": "đặt hàng"
+        },
+        {
+          "id": 780,
+          "reading": "なげだす",
+          "kanji": "投げ出す",
+          "meaningEnglish": "throw away",
+          "meaningVietnamese": "vứt bỏ"
+        },
+        {
+          "id": 781,
+          "reading": "なれしたしむ",
+          "kanji": "慣れ親しむ",
+          "meaningEnglish": "become familiar",
+          "meaningVietnamese": "trở nên quen thuộc"
+        },
+        {
+          "id": 782,
+          "reading": "ぬけだす",
+          "kanji": "抜け出す",
+          "meaningEnglish": "slip out",
+          "meaningVietnamese": "trốn thoát"
+        },
+        {
+          "id": 783,
+          "reading": "のりかえる",
+          "kanji": "乗り換える",
+          "meaningEnglish": "transfer",
+          "meaningVietnamese": "đổi xe"
+        },
+        {
+          "id": 784,
+          "reading": "のりこえる",
+          "kanji": "乗り越える",
+          "meaningEnglish": "overcome",
+          "meaningVietnamese": "vượt qua khó khăn"
+        },
+        {
+          "id": 785,
+          "reading": "のりすごす",
+          "kanji": "乗り過ごす",
+          "meaningEnglish": "miss one's stop",
+          "meaningVietnamese": "đi quá ga"
+        },
+        {
+          "id": 786,
+          "reading": "のりおくれる",
+          "kanji": "乗り遅れる",
+          "meaningEnglish": "miss the train",
+          "meaningVietnamese": "nhỡ tàu"
+        },
+        {
+          "id": 787,
+          "reading": "はらいもどす",
+          "kanji": "払い戻す",
+          "meaningEnglish": "refund",
+          "meaningVietnamese": "trả lại tiền"
+        },
+        {
+          "id": 788,
+          "reading": "ひきかえす",
+          "kanji": "引き返す",
+          "meaningEnglish": "return",
+          "meaningVietnamese": "quay lại"
+        },
+        {
+          "id": 789,
+          "reading": "ひきだす",
+          "kanji": "引き出す",
+          "meaningEnglish": "pull out",
+          "meaningVietnamese": "kéo ra"
+        },
+        {
+          "id": 790,
+          "reading": "ひろめなおす",
+          "kanji": "広め直す",
+          "meaningEnglish": "spread again",
+          "meaningVietnamese": "truyền bá lại"
+        },
+        {
+          "id": 791,
+          "reading": "ふりかえる",
+          "kanji": "振り返る",
+          "meaningEnglish": "look back",
+          "meaningVietnamese": "ngoảnh lại"
+        },
+        {
+          "id": 792,
+          "reading": "むかえにいく",
+          "kanji": "迎えに行く",
+          "meaningEnglish": "go to meet",
+          "meaningVietnamese": "đi đón"
+        },
+        {
+          "id": 793,
+          "reading": "むかえにくる",
+          "kanji": "迎えに来る",
+          "meaningEnglish": "come to meet",
+          "meaningVietnamese": "đến đón"
+        },
+        {
+          "id": 794,
+          "reading": "やりなおす",
+          "kanji": "やり直す",
+          "meaningEnglish": "redo",
+          "meaningVietnamese": "làm lại"
+        },
+        {
+          "id": 795,
+          "reading": "よびかける",
+          "kanji": "呼びかける",
+          "meaningEnglish": "call out",
+          "meaningVietnamese": "kêu gọi"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 11",
+      "words": [
+        {
+          "id": 796,
+          "reading": "エネルギー",
+          "kanji": "エネルギー",
+          "meaningEnglish": "energy",
+          "meaningVietnamese": "năng lượng"
+        },
+        {
+          "id": 797,
+          "reading": "ガソリン",
+          "kanji": "ガソリン",
+          "meaningEnglish": "gasoline",
+          "meaningVietnamese": "xăng"
+        },
+        {
+          "id": 798,
+          "reading": "プラスチック",
+          "kanji": "プラスチック",
+          "meaningEnglish": "plastic",
+          "meaningVietnamese": "nhựa"
+        },
+        {
+          "id": 799,
+          "reading": "リサイクル",
+          "kanji": "リサイクルスル",
+          "meaningEnglish": "recycling",
+          "meaningVietnamese": "tái chế"
+        },
+        {
+          "id": 800,
+          "reading": "ボランティア",
+          "kanji": "ボランティア",
+          "meaningEnglish": "volunteer",
+          "meaningVietnamese": "tình nguyện viên"
+        },
+        {
+          "id": 801,
+          "reading": "システム",
+          "kanji": "システム",
+          "meaningEnglish": "system",
+          "meaningVietnamese": "hệ thống"
+        },
+        {
+          "id": 802,
+          "reading": "ネットワーク",
+          "kanji": "ネットワーク",
+          "meaningEnglish": "network",
+          "meaningVietnamese": "mạng lưới"
+        },
+        {
+          "id": 803,
+          "reading": "データ",
+          "kanji": "データ",
+          "meaningEnglish": "data",
+          "meaningVietnamese": "dữ liệu"
+        },
+        {
+          "id": 804,
+          "reading": "ソフト",
+          "kanji": "ソフト",
+          "meaningEnglish": "software",
+          "meaningVietnamese": "phần mềm"
+        },
+        {
+          "id": 805,
+          "reading": "ハード",
+          "kanji": "ハード",
+          "meaningEnglish": "hardware",
+          "meaningVietnamese": "phần cứng"
+        },
+        {
+          "id": 806,
+          "reading": "ファイル",
+          "kanji": "ファイル",
+          "meaningEnglish": "file",
+          "meaningVietnamese": "tập tin"
+        },
+        {
+          "id": 807,
+          "reading": "コントロール",
+          "kanji": "コントロールスル",
+          "meaningEnglish": "control",
+          "meaningVietnamese": "kiểm soát"
+        },
+        {
+          "id": 808,
+          "reading": "リセット",
+          "kanji": "リセットスル",
+          "meaningEnglish": "reset",
+          "meaningVietnamese": "cài đặt lại"
+        },
+        {
+          "id": 809,
+          "reading": "スタート",
+          "kanji": "スタートスル",
+          "meaningEnglish": "start",
+          "meaningVietnamese": "bắt đầu"
+        },
+        {
+          "id": 810,
+          "reading": "ゴール",
+          "kanji": "ゴール",
+          "meaningEnglish": "goal",
+          "meaningVietnamese": "đích/bàn thắng"
+        },
+        {
+          "id": 811,
+          "reading": "リミット",
+          "kanji": "リミット",
+          "meaningEnglish": "limit",
+          "meaningVietnamese": "giới hạn"
+        },
+        {
+          "id": 812,
+          "reading": "トップ",
+          "kanji": "トップ",
+          "meaningEnglish": "top",
+          "meaningVietnamese": "đỉnh/đầu bảng"
+        },
+        {
+          "id": 813,
+          "reading": "ラスト",
+          "kanji": "ラスト",
+          "meaningEnglish": "last",
+          "meaningVietnamese": "cuối cùng"
+        },
+        {
+          "id": 814,
+          "reading": "ベスト",
+          "kanji": "ベスト",
+          "meaningEnglish": "best",
+          "meaningVietnamese": "tốt nhất"
+        },
+        {
+          "id": 815,
+          "reading": "ワースト",
+          "kanji": "ワースト",
+          "meaningEnglish": "worst",
+          "meaningVietnamese": "tồi nhất"
+        },
+        {
+          "id": 816,
+          "reading": "レギュラー",
+          "kanji": "レギュラー",
+          "meaningEnglish": "regular",
+          "meaningVietnamese": "thông thường"
+        },
+        {
+          "id": 817,
+          "reading": "スペシャル",
+          "kanji": "スペシャル",
+          "meaningEnglish": "special",
+          "meaningVietnamese": "đặc biệt"
+        },
+        {
+          "id": 818,
+          "reading": "プロ",
+          "kanji": "プロ",
+          "meaningEnglish": "professional",
+          "meaningVietnamese": "chuyên nghiệp"
+        },
+        {
+          "id": 819,
+          "reading": "アマ",
+          "kanji": "アマ",
+          "meaningEnglish": "amateur",
+          "meaningVietnamese": "nghiệp dư"
+        },
+        {
+          "id": 820,
+          "reading": "ライバル",
+          "kanji": "ライバル",
+          "meaningEnglish": "rival",
+          "meaningVietnamese": "đối thủ"
+        },
+        {
+          "id": 821,
+          "reading": "パートナー",
+          "kanji": "パートナー",
+          "meaningEnglish": "partner",
+          "meaningVietnamese": "đối tác/bạn đời"
+        },
+        {
+          "id": 822,
+          "reading": "リーダー",
+          "kanji": "リーダー",
+          "meaningEnglish": "leader",
+          "meaningVietnamese": "người lãnh đạo"
+        },
+        {
+          "id": 823,
+          "reading": "キャプテン",
+          "kanji": "キャプテン",
+          "meaningEnglish": "captain",
+          "meaningVietnamese": "đội trưởng"
+        },
+        {
+          "id": 824,
+          "reading": "コーチ",
+          "kanji": "コーチ",
+          "meaningEnglish": "coach",
+          "meaningVietnamese": "huấn luyện viên"
+        },
+        {
+          "id": 825,
+          "reading": "ファン",
+          "kanji": "ファン",
+          "meaningEnglish": "fan",
+          "meaningVietnamese": "người hâm mộ"
+        },
+        {
+          "id": 826,
+          "reading": "ゲスト",
+          "kanji": "ゲスト",
+          "meaningEnglish": "guest",
+          "meaningVietnamese": "khách"
+        },
+        {
+          "id": 827,
+          "reading": "ホスト",
+          "kanji": "ホスト",
+          "meaningEnglish": "host",
+          "meaningVietnamese": "chủ"
+        },
+        {
+          "id": 828,
+          "reading": "マスター",
+          "kanji": "マスター",
+          "meaningEnglish": "master",
+          "meaningVietnamese": "ông chủ/nắm vững"
+        },
+        {
+          "id": 829,
+          "reading": "コーナー",
+          "kanji": "コーナー",
+          "meaningEnglish": "corner",
+          "meaningVietnamese": "góc"
+        },
+        {
+          "id": 830,
+          "reading": "エリア",
+          "kanji": "エリア",
+          "meaningEnglish": "area",
+          "meaningVietnamese": "khu vực"
+        },
+        {
+          "id": 831,
+          "reading": "コース",
+          "kanji": "コース",
+          "meaningEnglish": "course",
+          "meaningVietnamese": "khóa học/lộ trình"
+        },
+        {
+          "id": 832,
+          "reading": "センター",
+          "kanji": "センター",
+          "meaningEnglish": "center",
+          "meaningVietnamese": "trung tâm"
+        },
+        {
+          "id": 833,
+          "reading": "フロント",
+          "kanji": "フロント",
+          "meaningEnglish": "front",
+          "meaningVietnamese": "phía trước/quầy lễ tân"
+        },
+        {
+          "id": 834,
+          "reading": "ホール",
+          "kanji": "ホール",
+          "meaningEnglish": "hall",
+          "meaningVietnamese": "hội trường"
+        },
+        {
+          "id": 835,
+          "reading": "ステージ",
+          "kanji": "ステージ",
+          "meaningEnglish": "stage",
+          "meaningVietnamese": "sân khấu"
+        }
+      ]
+    },
+    {
+      "lessonName": "Matome 3",
+      "words": [
+        {
+          "id": 836,
+          "reading": "にる",
+          "kanji": "煮る",
+          "meaningEnglish": "stew, boil",
+          "meaningVietnamese": "ninh/kho (tha động từ)"
+        },
+        {
+          "id": 837,
+          "reading": "にえる",
+          "kanji": "煮える",
+          "meaningEnglish": "be boiled",
+          "meaningVietnamese": "được ninh (tự động từ)"
+        },
+        {
+          "id": 838,
+          "reading": "やく",
+          "kanji": "焼く",
+          "meaningEnglish": "bake, grill",
+          "meaningVietnamese": "nướng (tha động từ)"
+        },
+        {
+          "id": 839,
+          "reading": "やける",
+          "kanji": "焼ける",
+          "meaningEnglish": "be grilled",
+          "meaningVietnamese": "được nướng (tự động từ)"
+        },
+        {
+          "id": 840,
+          "reading": "ゆでる",
+          "kanji": "茹でる",
+          "meaningEnglish": "boil",
+          "meaningVietnamese": "luộc"
+        },
+        {
+          "id": 841,
+          "reading": "あげる",
+          "kanji": "揚げる",
+          "meaningEnglish": "deep-fry",
+          "meaningVietnamese": "chiên/rán"
+        },
+        {
+          "id": 842,
+          "reading": "いためる",
+          "kanji": "炒める",
+          "meaningEnglish": "stir-fry",
+          "meaningVietnamese": "xào"
+        },
+        {
+          "id": 843,
+          "reading": "むす",
+          "kanji": "蒸す",
+          "meaningEnglish": "steam",
+          "meaningVietnamese": "hấp"
+        },
+        {
+          "id": 844,
+          "reading": "たたく",
+          "kanji": "叩く",
+          "meaningEnglish": "mince, beat",
+          "meaningVietnamese": "băm/đập"
+        },
+        {
+          "id": 845,
+          "reading": "きざむ",
+          "kanji": "刻む",
+          "meaningEnglish": "chop",
+          "meaningVietnamese": "thái nhỏ"
+        }
+      ]
+    },
+    {
+      "lessonName": "Unit 12",
+      "words": [
+        {
+          "id": 846,
+          "reading": "あるいは",
+          "kanji": "あるいは",
+          "meaningEnglish": "or",
+          "meaningVietnamese": "hoặc là"
+        },
+        {
+          "id": 847,
+          "reading": "および",
+          "kanji": "及び",
+          "meaningEnglish": "and",
+          "meaningVietnamese": "và"
+        },
+        {
+          "id": 848,
+          "reading": "さらに",
+          "kanji": "更に",
+          "meaningEnglish": "furthermore",
+          "meaningVietnamese": "hơn nữa"
+        },
+        {
+          "id": 849,
+          "reading": "しかるに",
+          "kanji": "然るに",
+          "meaningEnglish": "however",
+          "meaningVietnamese": "tuy nhiên"
+        },
+        {
+          "id": 850,
+          "reading": "したがって",
+          "kanji": "従って",
+          "meaningEnglish": "consequently",
+          "meaningVietnamese": "do đó"
+        },
+        {
+          "id": 851,
+          "reading": "すると",
+          "kanji": "すると",
+          "meaningEnglish": "then",
+          "meaningVietnamese": "sau đó"
+        },
+        {
+          "id": 852,
+          "reading": "だが",
+          "kanji": "だが",
+          "meaningEnglish": "but",
+          "meaningVietnamese": "nhưng"
+        },
+        {
+          "id": 853,
+          "reading": "だから",
+          "kanji": "だから",
+          "meaningEnglish": "so",
+          "meaningVietnamese": "vì thế"
+        },
+        {
+          "id": 854,
+          "reading": "ただ",
+          "kanji": "ただ",
+          "meaningEnglish": "merely, however",
+          "meaningVietnamese": "chỉ là/nhưng"
+        },
+        {
+          "id": 855,
+          "reading": "ただし",
+          "kanji": "但し",
+          "meaningEnglish": "however",
+          "meaningVietnamese": "nhưng mà"
+        },
+        {
+          "id": 856,
+          "reading": "だって",
+          "kanji": "だって",
+          "meaningEnglish": "because",
+          "meaningVietnamese": "bởi vì"
+        },
+        {
+          "id": 857,
+          "reading": "ついでに",
+          "kanji": "ついでに",
+          "meaningEnglish": "incidentally",
+          "meaningVietnamese": "nhân tiện"
+        },
+        {
+          "id": 858,
+          "reading": "つまり",
+          "kanji": "詰まり",
+          "meaningEnglish": "in other words",
+          "meaningVietnamese": "tóm lại là"
+        },
+        {
+          "id": 859,
+          "reading": "ていうか",
+          "kanji": "ていうか",
+          "meaningEnglish": "or rather",
+          "meaningVietnamese": "hay đúng hơn là"
+        },
+        {
+          "id": 860,
+          "reading": "ですから",
+          "kanji": "ですから",
+          "meaningEnglish": "therefore",
+          "meaningVietnamese": "vì vậy"
+        },
+        {
+          "id": 861,
+          "reading": "では",
+          "kanji": "では",
+          "meaningEnglish": "well then",
+          "meaningVietnamese": "vậy thì"
+        },
+        {
+          "id": 862,
+          "reading": "でも",
+          "kanji": "でも",
+          "meaningEnglish": "but",
+          "meaningVietnamese": "nhưng"
+        },
+        {
+          "id": 863,
+          "reading": "ところが",
+          "kanji": "ところが",
+          "meaningEnglish": "however",
+          "meaningVietnamese": "dẫu vậy"
+        },
+        {
+          "id": 864,
+          "reading": "ところで",
+          "kanji": "ところで",
+          "meaningEnglish": "by the way",
+          "meaningVietnamese": "thế còn"
+        },
+        {
+          "id": 865,
+          "reading": "なお",
+          "kanji": "尚",
+          "meaningEnglish": "still, in addition",
+          "meaningVietnamese": "vẫn còn/hơn nữa"
+        },
+        {
+          "id": 866,
+          "reading": "なぜなら",
+          "kanji": "なぜなら",
+          "meaningEnglish": "because",
+          "meaningVietnamese": "vì lý do là"
+        },
+        {
+          "id": 867,
+          "reading": "ならびに",
+          "kanji": "並びに",
+          "meaningEnglish": "as well as",
+          "meaningVietnamese": "cũng như"
+        },
+        {
+          "id": 868,
+          "reading": "もしくは",
+          "kanji": "若しくは",
+          "meaningEnglish": "or",
+          "meaningVietnamese": "hoặc là"
+        },
+        {
+          "id": 869,
+          "reading": "もっとも",
+          "kanji": "尤も",
+          "meaningEnglish": "though",
+          "meaningVietnamese": "mặc dù"
+        },
+        {
+          "id": 870,
+          "reading": "さて",
+          "kanji": "さて",
+          "meaningEnglish": "well",
+          "meaningVietnamese": "nào"
+        },
+        {
+          "id": 871,
+          "reading": "それで",
+          "kanji": "それで",
+          "meaningEnglish": "and then",
+          "meaningVietnamese": "vì thế/sau đó"
+        },
+        {
+          "id": 872,
+          "reading": "それでは",
+          "kanji": "それでは",
+          "meaningEnglish": "in that case",
+          "meaningVietnamese": "nếu vậy thì"
+        },
+        {
+          "id": 873,
+          "reading": "それに",
+          "kanji": "それに",
+          "meaningEnglish": "besides",
+          "meaningVietnamese": "vả lại"
+        },
+        {
+          "id": 874,
+          "reading": "それとも",
+          "kanji": "それとも",
+          "meaningEnglish": "or else",
+          "meaningVietnamese": "hay là"
+        },
+        {
+          "id": 875,
+          "reading": "それなのに",
+          "kanji": "それなのに",
+          "meaningEnglish": "despite that",
+          "meaningVietnamese": "vậy mà"
+        },
+        {
+          "id": 876,
+          "reading": "それなら",
+          "kanji": "それなら",
+          "meaningEnglish": "if so",
+          "meaningVietnamese": "nếu thế thì"
+        },
+        {
+          "id": 877,
+          "reading": "それならに",
+          "kanji": "それならに",
+          "meaningEnglish": "accordingly",
+          "meaningVietnamese": "tương ứng"
+        },
+        {
+          "id": 878,
+          "reading": "それゆえ",
+          "kanji": "それゆえ",
+          "meaningEnglish": "therefore",
+          "meaningVietnamese": "vì lẽ đó"
+        },
+        {
+          "id": 879,
+          "reading": "および",
+          "kanji": "および",
+          "meaningEnglish": "as well as",
+          "meaningVietnamese": "và"
+        },
+        {
+          "id": 880,
+          "reading": "また",
+          "kanji": "又",
+          "meaningEnglish": "again, also",
+          "meaningVietnamese": "lại/ngoài ra"
+        }
+      ]
+    }
+  ]
+}
